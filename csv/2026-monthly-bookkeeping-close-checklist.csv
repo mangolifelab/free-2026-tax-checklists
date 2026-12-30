@@ -1,0 +1,22 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,A,Banking,A-1,Bank statements for all accounts,"month-end PDF, every account"
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,A,Banking,A-2,Credit card statements and CSV exports,"all cards, month-end"
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,A,Banking,A-3,Bank and credit card reconciliations,completed and signed
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,A,Banking,A-4,Loan and lease statements,month-end balances
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,A,Banking,A-5,Petty cash and undeposited funds,counts and receipts
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,B,Revenue & receivables,B-1,Sales register and processor statements,"Stripe, Square, PayPal"
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,B,Revenue & receivables,B-2,Customer invoices and AR aging,as of month-end
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,B,Revenue & receivables,B-3,"Refunds, chargebacks and credits",supporting detail
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,B,Revenue & receivables,B-4,Deposits in transit and deferred revenue,list with dates
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,B,Revenue & receivables,B-5,Sales tax collected and remitted,returns and payment confirmations
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,C,Spend & payables,C-1,Receipts over $75,photo or PDF
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,C,Spend & payables,C-2,Vendor invoices and bills,paid and unpaid
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,C,Spend & payables,C-3,Accounts payable aging,as of month-end
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,C,Spend & payables,C-4,Expense reports and card receipts,with business purpose
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,C,Spend & payables,C-5,Recurring subscriptions and leases,new or changed items
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,C,Spend & payables,C-6,Contractor payments and W-9s,"$2,000 threshold for 1099-NEC"
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,D,Payroll & close,D-1,Payroll summary reports,"gross, taxes, net by employee"
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,D,Payroll & close,D-2,Payroll tax filings and deposits,"941, state, 401(k)"
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,D,Payroll & close,D-3,Prior-month reconciliation and trial balance,from your last close
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,D,Payroll & close,D-4,Journal entries,"depreciation, prepaid, accruals, inventory"
+13,2026-monthly-bookkeeping-close-checklist,2026 Monthly Bookkeeping — Month-End Close Checklist,D,Payroll & close,D-5,Financial statements and budget vs. actual,PDF package for the owner

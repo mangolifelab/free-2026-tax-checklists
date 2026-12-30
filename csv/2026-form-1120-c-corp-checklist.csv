@@ -1,0 +1,24 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,A,Financial statements,A-1,2026 trial balance and general ledger,"year-end, all accounts"
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,A,Financial statements,A-2,Bank statements and reconciliations,"all accounts, Jan to Dec 2026"
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,A,Financial statements,A-3,Accounts receivable aging,as of 12/31/2026
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,A,Financial statements,A-4,Accounts payable aging and open bills,as of 12/31/2026
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,A,Financial statements,A-5,"Fixed asset register, 2026 additions and disposals","date, cost, method"
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,A,Financial statements,A-6,"Inventory, cost of goods sold and Form 1125-A data",as of 12/31/2026
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,B,Book–tax differences,B-1,Schedule M-1 and M-2 (or M-3) support,book–tax differences and earnings and profits
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,B,Book–tax differences,B-2,Schedule L balance sheet data,beginning and end of year
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,B,Book–tax differences,B-3,Form 4562 depreciation schedules and §179 elections,by asset
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,B,Book–tax differences,B-4,Form 4797 sales of business property,"asset, date, proceeds, cost"
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,B,Book–tax differences,B-5,Form 8594 purchase or sale of business assets,if any
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,B,Book–tax differences,B-6,Net operating loss and capital loss carryforwards,prior-year Schedule K data
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,C,Compensation & deductions,C-1,Officer compensation and Form 1125-E detail,"required when total receipts are $500,000 or more"
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,C,Compensation & deductions,C-2,"Payroll registers, W-2/W-3 and Forms 941",all four quarters
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,C,Compensation & deductions,C-3,Company-paid benefits and retirement plan contributions,plan report and amounts
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,C,Compensation & deductions,C-4,Interest expense and §163(j) limitation data,loans and leases
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,C,Compensation & deductions,C-5,Charitable contributions,"10% of taxable income limit, receipts"
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,C,Compensation & deductions,C-6,"Travel, meals (50%), insurance, legal and professional fees",ledger detail
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,D,Payments & compliance,D-1,2026 estimated tax payments and overpayment applied,dates and amounts
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,D,Payments & compliance,D-2,"Prior-year Form 1120, state returns and workpapers",as filed
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,D,Payments & compliance,D-3,"State apportionment, nexus and franchise tax data",every state
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,D,Payments & compliance,D-4,Form 5472 and related-party transactions,25%+ foreign shareholders
+4,2026-form-1120-c-corp-checklist,2026 Form 1120 — C Corporation Tax Return Checklist,D,Payments & compliance,D-5,IRS and state notices received in 2026,every page

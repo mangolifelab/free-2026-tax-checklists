@@ -1,0 +1,24 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,A,Formation & election,A-1,Articles of Incorporation and state filing receipt,stamped copy
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,A,Formation & election,A-2,Form 2553 and IRS acceptance,election effective date; late relief if needed
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,A,Formation & election,A-3,"Bylaws, organizational minutes and shareholder register",signed
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,A,Formation & election,A-4,EIN letter (CP 575) and state tax registrations,"sales tax, withholding"
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,A,Formation & election,A-5,State S corporation election or recognition,if your state requires it
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,B,Ownership & banking,B-1,Capital contributions and stock certificates,dates and amounts
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,B,Ownership & banking,B-2,Shareholder loans and advances,"notes, interest rates, balances"
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,B,Ownership & banking,B-3,Bank statements and reconciliations,every account since opening
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,B,Ownership & banking,B-4,"Lease, contract and loan agreements","rent, equipment, lines of credit"
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,C,Payroll & compliance,C-1,Payroll setup and first payroll register,"pay date, gross, withholding"
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,C,Payroll & compliance,C-2,W-4 and I-9 for every employee and officer,on file
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,C,Payroll & compliance,C-3,Officer compensation decision,reasonable salary analysis
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,C,Payroll & compliance,C-4,941 deposits and state payroll filings,EFTPS confirmations
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,C,Payroll & compliance,C-5,Workers' compensation and business insurance,policy certificates
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,D,Accounting setup,D-1,Chart of accounts and opening balances,trial balance as of day one
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,D,Accounting setup,D-2,Accounting software and QuickBooks access,read-only or accountant user
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,D,Accounting setup,D-3,Predecessor records,"prior returns, depreciation, workpapers"
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,D,Accounting setup,D-4,Fixed assets and opening inventory,"cost, date, method"
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,D,Accounting setup,D-5,1099-NEC and W-9s for contractors,"$2,000 threshold for 2026"
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,E,PBC Portal setup — collect it with one link,E-1,Add the client file in PBC Portal,"firm name, client name, email"
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,E,PBC Portal setup — collect it with one link,E-2,Pick the 1120-S preset or your own onboarding list,edit the list before you send
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,E,PBC Portal setup — collect it with one link,E-3,Send one no-login link,the client uploads against each request
+20,2026-new-business-s-corp-onboarding-pbc-checklist,2026 New Business — S Corporation Onboarding Checklist,E,PBC Portal setup — collect it with one link,E-4,Turn on D-7 and D-3 reminders,accept or return each item with a reason

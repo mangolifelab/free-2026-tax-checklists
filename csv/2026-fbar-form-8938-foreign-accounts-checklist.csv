@@ -1,0 +1,20 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,A,Foreign accounts,A-1,Every foreign bank and brokerage account,"account number, institution, address, country"
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,A,Foreign accounts,A-2,Account type and ownership,"personal, joint, business, trust, signature authority"
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,A,Foreign accounts,A-3,Accounts opened or closed during 2026,month opened or closed
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,A,Foreign accounts,A-4,Signature or other authority accounts,signing power without a financial interest
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,A,Foreign accounts,A-5,Spouse accounts and joint owners,names and ownership percentages
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,A,Foreign accounts,A-6,Foreign retirement and pension accounts,"country, plan, balance"
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,B,Balances & values,B-1,Maximum value during 2026,highest balance in the account's currency
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,B,Balances & values,B-2,Year-end balance,"December 31, 2026 statement"
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,B,Balances & values,B-3,USD conversion,the end-of-year exchange rate used
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,B,Balances & values,B-4,Statements for every account,"monthly or year-end, as issued"
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,C,Other specified foreign assets,C-1,Foreign stocks and securities held outside an account,"issuer, value"
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,C,Other specified foreign assets,C-2,"Foreign partnership, trust or corporation interests",K-1s or ownership detail
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,C,Other specified foreign assets,C-3,Foreign life insurance or annuity,cash value and surrender value
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,C,Other specified foreign assets,C-4,Foreign pension entitlements,vested value
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,D,Filing details & other forms,D-1,Prior FBAR and Form 8938 copies,"as filed, with FinCEN IDs"
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,D,Filing details & other forms,D-2,Residency dates,330-day test or bona fide residence abroad
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,D,Filing details & other forms,D-3,Filing status,"single, married filing jointly or separately"
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,D,Filing details & other forms,D-4,Related forms,"926, 3520, 5471, 8621, 8865, 8868"
+9,2026-fbar-form-8938-foreign-accounts-checklist,2026 FBAR & Form 8938 — Foreign Account Reporting Checklist,D,Filing details & other forms,D-5,Prior penalties or delinquent filings,notice dates and reasons

@@ -1,0 +1,206 @@
+{
+ "checklist_no": 4,
+ "slug": "2026-form-1120-c-corp-checklist",
+ "title": "2026 Form 1120 — C Corporation Tax Return Checklist",
+ "h1": [
+  "2026 Form 1120",
+  "C Corporation Tax Return Checklist"
+ ],
+ "lede": "Documents to gather for a calendar-year C corporation return: financial statements, book–tax differences, officer compensation and the tax computation.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "April 15, 2027",
+  "note": "Calendar-year C corporation"
+ },
+ "key_date_2": {
+  "label": "EXTENSION",
+  "date": "Oct 15, 2027",
+  "note": "Form 7004 — extend filing, not payment"
+ },
+ "facts": [
+  {
+   "label": "Federal corporate rate",
+   "amount": "21%",
+   "note": "flat rate on taxable income"
+  },
+  {
+   "label": "Section 179",
+   "amount": "$2,560,000",
+   "note": "100% bonus depreciation on qualifying property acquired after Jan 19, 2025"
+  },
+  {
+   "label": "Estimated tax",
+   "amount": "Apr 15 · Jun 15 · Sep 15 · Dec 15",
+   "note": "Form 1120-W; an extension does not extend the payment"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Financial statements",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "2026 trial balance and general ledger",
+     "detail": "year-end, all accounts"
+    },
+    {
+     "id": "A-2",
+     "title": "Bank statements and reconciliations",
+     "detail": "all accounts, Jan to Dec 2026"
+    },
+    {
+     "id": "A-3",
+     "title": "Accounts receivable aging",
+     "detail": "as of 12/31/2026"
+    },
+    {
+     "id": "A-4",
+     "title": "Accounts payable aging and open bills",
+     "detail": "as of 12/31/2026"
+    },
+    {
+     "id": "A-5",
+     "title": "Fixed asset register, 2026 additions and disposals",
+     "detail": "date, cost, method"
+    },
+    {
+     "id": "A-6",
+     "title": "Inventory, cost of goods sold and Form 1125-A data",
+     "detail": "as of 12/31/2026"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Book–tax differences",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Schedule M-1 and M-2 (or M-3) support",
+     "detail": "book–tax differences and earnings and profits"
+    },
+    {
+     "id": "B-2",
+     "title": "Schedule L balance sheet data",
+     "detail": "beginning and end of year"
+    },
+    {
+     "id": "B-3",
+     "title": "Form 4562 depreciation schedules and §179 elections",
+     "detail": "by asset"
+    },
+    {
+     "id": "B-4",
+     "title": "Form 4797 sales of business property",
+     "detail": "asset, date, proceeds, cost"
+    },
+    {
+     "id": "B-5",
+     "title": "Form 8594 purchase or sale of business assets",
+     "detail": "if any"
+    },
+    {
+     "id": "B-6",
+     "title": "Net operating loss and capital loss carryforwards",
+     "detail": "prior-year Schedule K data"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Compensation & deductions",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Officer compensation and Form 1125-E detail",
+     "detail": "required when total receipts are $500,000 or more"
+    },
+    {
+     "id": "C-2",
+     "title": "Payroll registers, W-2/W-3 and Forms 941",
+     "detail": "all four quarters"
+    },
+    {
+     "id": "C-3",
+     "title": "Company-paid benefits and retirement plan contributions",
+     "detail": "plan report and amounts"
+    },
+    {
+     "id": "C-4",
+     "title": "Interest expense and §163(j) limitation data",
+     "detail": "loans and leases"
+    },
+    {
+     "id": "C-5",
+     "title": "Charitable contributions",
+     "detail": "10% of taxable income limit, receipts"
+    },
+    {
+     "id": "C-6",
+     "title": "Travel, meals (50%), insurance, legal and professional fees",
+     "detail": "ledger detail"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Payments & compliance",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "2026 estimated tax payments and overpayment applied",
+     "detail": "dates and amounts"
+    },
+    {
+     "id": "D-2",
+     "title": "Prior-year Form 1120, state returns and workpapers",
+     "detail": "as filed"
+    },
+    {
+     "id": "D-3",
+     "title": "State apportionment, nexus and franchise tax data",
+     "detail": "every state"
+    },
+    {
+     "id": "D-4",
+     "title": "Form 5472 and related-party transactions",
+     "detail": "25%+ foreign shareholders"
+    },
+    {
+     "id": "D-5",
+     "title": "IRS and state notices received in 2026",
+     "detail": "every page"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Section 179 and bonus",
+   "detail": "$2,560,000 expensing limit for 2026 and 100% bonus depreciation on qualifying property acquired after Jan 19, 2025."
+  },
+  {
+   "label": "Estimated tax",
+   "detail": "four equal installments on April 15, June 15, September 15 and December 15, 2027 for the 2027 tax year; an extension does not extend payment."
+  },
+  {
+   "label": "1099-NEC",
+   "detail": "contractors paid $2,000 or more in 2026 need a 1099-NEC; W-9s before the next payment."
+  }
+ ],
+ "meta_title": "2026 Form 1120 Checklist for C Corporations (Tax Year 2026)",
+ "meta_desc": "A 2026 Form 1120 checklist: financial statements, book–tax differences, officer compensation, estimated tax and the April 15, 2027 deadline.",
+ "keywords": "2026 form 1120 checklist · c corporation tax return checklist",
+ "preset": "none (new)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-form-1120-c-corp-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-form-1120-c-corp-checklist.pdf",
+ "item_count": 23,
+ "section_count": 4,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

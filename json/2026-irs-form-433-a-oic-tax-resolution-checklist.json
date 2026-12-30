@@ -1,0 +1,227 @@
+{
+ "checklist_no": 10,
+ "slug": "2026-irs-form-433-a-oic-tax-resolution-checklist",
+ "title": "2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist",
+ "h1": [
+  "2026 Form 433-A (OIC)",
+  "Individual Offer in Compromise Checklist"
+ ],
+ "lede": "The personal income, expense and asset detail an individual client must document to submit Form 656 with Form 433-A (OIC).",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "SUBMIT",
+  "date": "With Form 656",
+  "note": "Any time — filed with the IRS offer unit"
+ },
+ "key_date_2": {
+  "label": "APPLICATION FEE",
+  "date": "$205",
+  "note": "Waived with low-income certification"
+ },
+ "facts": [
+  {
+   "label": "Lump sum option",
+   "amount": "20% with offer",
+   "note": "remaining balance in 5 or fewer payments within 5 months of acceptance"
+  },
+  {
+   "label": "Periodic payment",
+   "amount": "6–24 months",
+   "note": "first payment with the offer, then monthly while the IRS reviews"
+  },
+  {
+   "label": "Low-income waiver",
+   "amount": "Fee and payments waived",
+   "note": "household income at or below the chart in Form 656"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Personal information",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Form 656 and Form 433-A (OIC)",
+     "detail": "signed, April 2026 version"
+    },
+    {
+     "id": "A-2",
+     "title": "Identification",
+     "detail": "photo ID, SSN, date of birth, marital status"
+    },
+    {
+     "id": "A-3",
+     "title": "Household members and dependents",
+     "detail": "names, ages, relationship"
+    },
+    {
+     "id": "A-4",
+     "title": "Address and contact details",
+     "detail": "years at address, phone, email"
+    },
+    {
+     "id": "A-5",
+     "title": "Prior offer or installment agreement history",
+     "detail": "dates, amounts, outcomes"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Income",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Wages and salaries",
+     "detail": "last three months of pay stubs, year-to-date"
+    },
+    {
+     "id": "B-2",
+     "title": "Self-employment income",
+     "detail": "Schedule C, profit and loss, last three months"
+    },
+    {
+     "id": "B-3",
+     "title": "Social Security, pension and retirement income",
+     "detail": "SSA-1099, 1099-R"
+    },
+    {
+     "id": "B-4",
+     "title": "Rental, interest, dividends and other income",
+     "detail": "statements"
+    },
+    {
+     "id": "B-5",
+     "title": "Household income",
+     "detail": "spouse and other earners, proof of amounts"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Expenses",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Housing",
+     "detail": "rent or mortgage statement, property tax, insurance"
+    },
+    {
+     "id": "C-2",
+     "title": "Utilities",
+     "detail": "electric, gas, water, trash, phone, internet"
+    },
+    {
+     "id": "C-3",
+     "title": "Transportation and vehicle",
+     "detail": "loan or lease, insurance, fuel, maintenance"
+    },
+    {
+     "id": "C-4",
+     "title": "Food, clothing and personal care",
+     "detail": "monthly amounts"
+    },
+    {
+     "id": "C-5",
+     "title": "Health care",
+     "detail": "insurance premiums, out-of-pocket medical, prescriptions"
+    },
+    {
+     "id": "C-6",
+     "title": "Court-ordered payments and child care",
+     "detail": "orders and payment records"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Assets",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Cash and bank accounts",
+     "detail": "last three months of statements for every account"
+    },
+    {
+     "id": "D-2",
+     "title": "Retirement accounts",
+     "detail": "IRA, 401(k), pension, current values"
+    },
+    {
+     "id": "D-3",
+     "title": "Real estate and vehicles",
+     "detail": "statements, valuations, loan balances"
+    },
+    {
+     "id": "D-4",
+     "title": "Investments and life insurance",
+     "detail": "brokerage, bonds, cash surrender value"
+    },
+    {
+     "id": "D-5",
+     "title": "Business assets, if self-employed",
+     "detail": "equipment, inventory, receivables"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Liabilities & the offer",
+   "items": [
+    {
+     "id": "E-1",
+     "title": "Federal tax debt",
+     "detail": "every year, notice and amount owed"
+    },
+    {
+     "id": "E-2",
+     "title": "Other taxes and debts",
+     "detail": "state, credit cards, loans, medical bills"
+    },
+    {
+     "id": "E-3",
+     "title": "Payment option",
+     "detail": "lump sum (20%) or periodic (6–24 months), proposed amount"
+    },
+    {
+     "id": "E-4",
+     "title": "Source of funds",
+     "detail": "how the offer and first payment will be paid"
+    },
+    {
+     "id": "E-5",
+     "title": "Compliance",
+     "detail": "all returns filed, current estimated tax, no open bankruptcy"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "The application package",
+   "detail": "Form 656, Form 433-A (OIC), and Form 433-B (OIC) if the client is self-employed or owns a business — incomplete packages are returned."
+  },
+  {
+   "label": "What goes with the offer",
+   "detail": "$205 application fee plus the first payment: 20% of a lump-sum offer, or the first periodic payment. Low-income certification (Form 656 chart) waives both."
+  },
+  {
+   "label": "Before the offer",
+   "detail": "all required returns must be filed and current estimated tax paid; an offer cannot be considered while a bankruptcy case is open."
+  }
+ ],
+ "meta_title": "2026 Form 433-A (OIC) Checklist: Offer in Compromise",
+ "meta_desc": "What to gather for Form 433-A (OIC): income, expenses, assets and liabilities for an Offer in Compromise, with the $205 fee and 20% lump-sum rules.",
+ "keywords": "form 433-a oic checklist · offer in compromise checklist 2026",
+ "preset": "none (new)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-irs-form-433-a-oic-tax-resolution-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-irs-form-433-a-oic-tax-resolution-checklist.pdf",
+ "item_count": 26,
+ "section_count": 5,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

@@ -1,0 +1,201 @@
+{
+ "checklist_no": 3,
+ "slug": "2026-form-1065-partnership-checklist",
+ "title": "2026 Form 1065 — Partnership Tax Return Checklist",
+ "h1": [
+  "2026 Form 1065",
+  "Partnership Tax Return Checklist"
+ ],
+ "lede": "The partner and bookkeeping documents a partnership needs to file the 2026 Form 1065 and K-1s by March 15, 2027.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "March 15, 2027",
+  "note": "Calendar-year partnership"
+ },
+ "key_date_2": {
+  "label": "EXTENSION",
+  "date": "Sept 15, 2027",
+  "note": "Form 7004 — extend filing, not payment"
+ },
+ "facts": [
+  {
+   "label": "K-1 deadline",
+   "amount": "March 15, 2027",
+   "note": "same day as the return; K-3 for partners needing international detail"
+  },
+  {
+   "label": "QBI thresholds",
+   "amount": "$201,750 · $403,500",
+   "note": "single · joint; wage, property and phase-in limits above"
+  },
+  {
+   "label": "Partner health insurance",
+   "amount": "On the K-1",
+   "note": "partnership-paid premiums are deducted by the partnership and reported to the partner"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Financial statements",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "2026 trial balance and general ledger",
+     "detail": "year-end"
+    },
+    {
+     "id": "A-2",
+     "title": "Bank statements and reconciliations, all accounts",
+     "detail": "Jan to Dec 2026"
+    },
+    {
+     "id": "A-3",
+     "title": "Accounts receivable aging",
+     "detail": "as of 12/31/2026"
+    },
+    {
+     "id": "A-4",
+     "title": "Accounts payable aging and open bills",
+     "detail": "as of 12/31/2026"
+    },
+    {
+     "id": "A-5",
+     "title": "Fixed asset register, 2026 additions and disposals",
+     "detail": "date, cost, method"
+    },
+    {
+     "id": "A-6",
+     "title": "Inventory count or valuation, if any",
+     "detail": "as of 12/31/2026"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Partners",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Partnership agreement and any amendments in 2026",
+     "detail": "signed copies"
+    },
+    {
+     "id": "B-2",
+     "title": "Ownership %, capital accounts, contributions and distributions",
+     "detail": "for each partner"
+    },
+    {
+     "id": "B-3",
+     "title": "Partner loans and guarantees",
+     "detail": "date, amount, terms"
+    },
+    {
+     "id": "B-4",
+     "title": "Partners who joined or left in 2026",
+     "detail": "date and terms"
+    },
+    {
+     "id": "B-5",
+     "title": "Guaranteed payments and partner health premiums",
+     "detail": "amounts per partner"
+    },
+    {
+     "id": "B-6",
+     "title": "Section 704(c) built-in gain and loss schedule",
+     "detail": "contributed property and allocations"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Liabilities & other",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Loan statements and debt schedule",
+     "detail": "as of 12/31/2026"
+    },
+    {
+     "id": "C-2",
+     "title": "State filings and states where you did business in 2026",
+     "detail": "list of states"
+    },
+    {
+     "id": "C-3",
+     "title": "2026 estimated payments and prior-year extension payment",
+     "detail": "dates and amounts"
+    },
+    {
+     "id": "C-4",
+     "title": "Rental activity (Form 8825) and §163(j) interest data",
+     "detail": "properties, leases, interest"
+    },
+    {
+     "id": "C-5",
+     "title": "Section 754 election and §743(b) basis adjustments",
+     "detail": "if elected in 2026"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Prior year & reports",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Prior-year 1065, K-1s and state returns",
+     "detail": "as filed"
+    },
+    {
+     "id": "D-2",
+     "title": "Capital account roll-forward",
+     "detail": "from last year's K-1s to this year"
+    },
+    {
+     "id": "D-3",
+     "title": "Schedule B and Schedule K-1 details",
+     "detail": "foreign partners, related-party transactions, TINs"
+    },
+    {
+     "id": "D-4",
+     "title": "§179 expense and QBI W-2 wage / UBIA information",
+     "detail": "by trade or business"
+    },
+    {
+     "id": "D-5",
+     "title": "IRS and state notices received in 2026",
+     "detail": "every page"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "QBI at the top",
+   "detail": "20% deduction above $201,750 single / $403,500 joint depends on W-2 wages and UBIA; K-1s must carry the right amounts."
+  },
+  {
+   "label": "1099-NEC",
+   "detail": "contractor payments of $2,000 or more in 2026 need a 1099-NEC and a W-9 on file; due February 1, 2027."
+  },
+  {
+   "label": "Basis detail",
+   "detail": "Section 704(c) and §754 elections made in 2026 affect every partner's K-1 — pull the agreements and schedules before the roll-forward."
+  }
+ ],
+ "meta_title": "2026 Form 1065 Checklist for Partnerships (Tax Year 2026)",
+ "meta_desc": "What a partnership needs for the 2026 Form 1065: financials, partner details, K-1 items, 704(c) basis schedules and the March 15, 2027 deadline.",
+ "keywords": "2026 form 1065 checklist · partnership tax return checklist 2026",
+ "preset": "partnership-1065 (12-item preset; A-1 to D-2 match it, extras added)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-form-1065-partnership-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-form-1065-partnership-checklist.pdf",
+ "item_count": 22,
+ "section_count": 4,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

@@ -1,0 +1,227 @@
+{
+ "checklist_no": 17,
+ "slug": "2026-real-estate-agent-tax-deduction-checklist",
+ "title": "2026 Real Estate Agent — Tax Deduction Checklist",
+ "h1": [
+  "2026 Real Estate Agent",
+  "Tax Deduction Checklist"
+ ],
+ "lede": "Commission income and the deductions a real estate agent claims on Schedule C — licensing, marketing, mileage, home office and retirement.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "April 15, 2027",
+  "note": "Calendar-year filer"
+ },
+ "key_date_2": {
+  "label": "ESTIMATED TAX",
+  "date": "Jan 15, 2027",
+  "note": "Fourth 2026 payment — then Apr 15, Jun 15, Sep 15"
+ },
+ "facts": [
+  {
+   "label": "2026 mileage",
+   "amount": "72.5¢ · 76¢",
+   "note": "Jan 1–Jun 30 · Jul 1–Dec 31 per mile"
+  },
+  {
+   "label": "Business gifts",
+   "amount": "$25",
+   "note": "per recipient, per year — keep the receipt"
+  },
+  {
+   "label": "1099-NEC threshold",
+   "amount": "$2,000",
+   "note": "from brokerages for 2026 commissions"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Income",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "1099-NEC forms from every brokerage",
+     "detail": "2026 commissions"
+    },
+    {
+     "id": "A-2",
+     "title": "Commission statements and closing statements",
+     "detail": "split and co-op detail"
+    },
+    {
+     "id": "A-3",
+     "title": "Referral fees and bonuses",
+     "detail": "received and paid"
+    },
+    {
+     "id": "A-4",
+     "title": "1099-K or payment app statements",
+     "detail": "Zelle, Venmo, PayPal"
+    },
+    {
+     "id": "A-5",
+     "title": "Other income",
+     "detail": "rentals, team splits, training, notary"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Licensing & professional",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Real estate license renewal",
+     "detail": "fees and dates"
+    },
+    {
+     "id": "B-2",
+     "title": "MLS, Realtor, state and local association dues",
+     "detail": "statements"
+    },
+    {
+     "id": "B-3",
+     "title": "Desk fees, franchise fees and brokerage splits",
+     "detail": "statements"
+    },
+    {
+     "id": "B-4",
+     "title": "Continuing education",
+     "detail": "courses, conferences, designations"
+    },
+    {
+     "id": "B-5",
+     "title": "E&O and business insurance",
+     "detail": "policy and premium"
+    },
+    {
+     "id": "B-6",
+     "title": "Professional subscriptions",
+     "detail": "software, associations"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Marketing & client costs",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Advertising",
+     "detail": "Zillow, portals, social media, direct mail"
+    },
+    {
+     "id": "C-2",
+     "title": "Photography, video and drone",
+     "detail": "invoices"
+    },
+    {
+     "id": "C-3",
+     "title": "Staging and open house costs",
+     "detail": "receipts"
+    },
+    {
+     "id": "C-4",
+     "title": "Signs, riders, flyers and business cards",
+     "detail": "invoices"
+    },
+    {
+     "id": "C-5",
+     "title": "Client closing gifts",
+     "detail": "$25 limit per recipient, per year"
+    },
+    {
+     "id": "C-6",
+     "title": "Website, CRM and lead generation",
+     "detail": "subscription statements"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Vehicle & home office",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Mileage log",
+     "detail": "showing dates, miles, destinations, business purpose"
+    },
+    {
+     "id": "D-2",
+     "title": "Vehicle expenses",
+     "detail": "fuel, insurance, repairs, parking, tolls"
+    },
+    {
+     "id": "D-3",
+     "title": "Home office",
+     "detail": "Form 8829: square footage, rent or mortgage interest, utilities"
+    },
+    {
+     "id": "D-4",
+     "title": "Phone, internet and computer",
+     "detail": "business use percentage"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Retirement, taxes & records",
+   "items": [
+    {
+     "id": "E-1",
+     "title": "SEP-IRA or Solo 401(k) contributions",
+     "detail": "plan statements; $24,500 deferral limit for 2026"
+    },
+    {
+     "id": "E-2",
+     "title": "Self-employed health insurance",
+     "detail": "premiums paid"
+    },
+    {
+     "id": "E-3",
+     "title": "HSA contributions",
+     "detail": "2026 limit $4,400 self / $8,750 family"
+    },
+    {
+     "id": "E-4",
+     "title": "Estimated tax payments",
+     "detail": "all four quarters for 2026"
+    },
+    {
+     "id": "E-5",
+     "title": "Prior-year return, entity documents and 1099-NEC to team",
+     "detail": "as filed"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Mileage mid-year change",
+   "detail": "72.5¢ per business mile January 1–June 30, 2026 and 76¢ July 1–December 31, 2026 — a showing log with dates is the support."
+  },
+  {
+   "label": "1099-NEC threshold",
+   "detail": "$2,000 for 2026 commissions and payments to team members or contractors — W-9 on file first."
+  },
+  {
+   "label": "QBI deduction",
+   "detail": "agents under the $201,750 single / $403,500 joint threshold can take the 20% deduction; above it, the SSTB phase-in applies over the next $75,000 / $150,000."
+  }
+ ],
+ "meta_title": "2026 Real Estate Agent Tax Deduction Checklist (Realtors)",
+ "meta_desc": "2026 real estate agent tax deduction checklist: commissions, MLS and desk fees, marketing, mileage at 72.5¢/76¢, home office, SEP-IRA and estimated tax.",
+ "keywords": "real estate agent tax deductions checklist 2026 · realtor tax deduction checklist",
+ "preset": "none (new)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-real-estate-agent-tax-deduction-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-real-estate-agent-tax-deduction-checklist.pdf",
+ "item_count": 26,
+ "section_count": 5,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

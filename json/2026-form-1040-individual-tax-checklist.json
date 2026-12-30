@@ -1,0 +1,225 @@
+{
+ "checklist_no": 1,
+ "slug": "2026-form-1040-individual-tax-checklist",
+ "title": "2026 Form 1040 — Individual Tax Return Checklist",
+ "h1": [
+  "2026 Form 1040",
+  "Individual Tax Return Checklist"
+ ],
+ "lede": "Everything to collect from an individual client before the 1040 is prepared — grouped the way the return is filled out, from income documents to prior-year identity checks.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "April 15, 2027",
+  "note": "Calendar-year individual"
+ },
+ "key_date_2": {
+  "label": "EXTENSION",
+  "date": "Oct 15, 2027",
+  "note": "Form 4868 — extend filing, not payment"
+ },
+ "facts": [
+  {
+   "label": "Standard deduction",
+   "amount": "$16,100 · $32,200",
+   "note": "single · married filing jointly ($24,150 head of household)"
+  },
+  {
+   "label": "SALT cap",
+   "amount": "$40,400",
+   "note": "30% phase-down above $505,000 MAGI; floor $10,000"
+  },
+  {
+   "label": "Child tax credit",
+   "amount": "$2,200",
+   "note": "per qualifying child; up to $1,700 refundable"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Income documents",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "W-2s from every employer",
+     "detail": "all jobs held in 2026; check box 12 codes TP and TT"
+    },
+    {
+     "id": "A-2",
+     "title": "1099 forms (NEC, INT, DIV, R, MISC, K)",
+     "detail": "every issuer; the 1099-NEC / 1099-MISC threshold is $2,000 for 2026 payments"
+    },
+    {
+     "id": "A-3",
+     "title": "K-1s from partnerships and S corporations",
+     "detail": "every entity"
+    },
+    {
+     "id": "A-4",
+     "title": "Brokerage and digital asset year-end statements",
+     "detail": "1099-B, 1099-DA, realized gains and losses"
+    },
+    {
+     "id": "A-5",
+     "title": "Social Security, pension and annuity statements",
+     "detail": "SSA-1099, 1099-R, 1099-Q"
+    },
+    {
+     "id": "A-6",
+     "title": "Unemployment, state refund and other government payments",
+     "detail": "1099-G, jury duty, prizes and awards"
+    },
+    {
+     "id": "A-7",
+     "title": "Rental income and expenses",
+     "detail": "Schedule E ledger, 1099-K, rent receipts"
+    },
+    {
+     "id": "A-8",
+     "title": "Foreign income and foreign account balances",
+     "detail": "1099 or account statements; see Form 8938 and FBAR"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Deductions & credits",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Mortgage interest (Form 1098) and property tax",
+     "detail": "1098, 1098-E, 1098-T"
+    },
+    {
+     "id": "B-2",
+     "title": "Charitable contribution receipts",
+     "detail": "over $250 each; itemizers deduct only gifts above 0.5% of AGI"
+    },
+    {
+     "id": "B-3",
+     "title": "Childcare and education expenses",
+     "detail": "totals for the year, provider name and tax ID"
+    },
+    {
+     "id": "B-4",
+     "title": "HSA, IRA and marketplace health insurance (1095-A, 5498)",
+     "detail": "2026 amounts"
+    },
+    {
+     "id": "B-5",
+     "title": "Medical and dental expenses",
+     "detail": "only the part above 7.5% of AGI"
+    },
+    {
+     "id": "B-6",
+     "title": "Student loan interest",
+     "detail": "Form 1098-E"
+    },
+    {
+     "id": "B-7",
+     "title": "Schedule 1-A new deductions",
+     "detail": "tips, overtime, car loan interest, senior $6,000 per person 65+"
+    },
+    {
+     "id": "B-8",
+     "title": "Dependent details",
+     "detail": "names, SSNs, dates of birth, custody order or Form 8332"
+    },
+    {
+     "id": "B-9",
+     "title": "Residential clean energy credit",
+     "detail": "solar electric, solar water heating, geothermal, battery storage — Form 5695"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Payments & business",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "2026 estimated tax payments",
+     "detail": "all four quarters"
+    },
+    {
+     "id": "C-2",
+     "title": "Schedule C income and expense summary, if self-employed",
+     "detail": "totals for the year"
+    },
+    {
+     "id": "C-3",
+     "title": "Prior-year overpayment applied and refunds received",
+     "detail": "amounts and dates"
+    },
+    {
+     "id": "C-4",
+     "title": "IRA and retirement distributions, basis records",
+     "detail": "Form 8606, 1099-R"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Prior year & identity",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Prior-year federal and state returns",
+     "detail": "both spouses"
+    },
+    {
+     "id": "D-2",
+     "title": "Photo ID and Social Security card",
+     "detail": "taxpayer and spouse"
+    },
+    {
+     "id": "D-3",
+     "title": "IRS or state notice from 2026",
+     "detail": "every page"
+    },
+    {
+     "id": "D-4",
+     "title": "Direct deposit details",
+     "detail": "bank routing and account number"
+    },
+    {
+     "id": "D-5",
+     "title": "Power of attorney and e-file authorization",
+     "detail": "Form 2848 / 8821"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Standard deduction",
+   "detail": "$16,100 single, $32,200 joint, $24,150 head of household; the $40,400 SALT cap phases down 30% above $505,000 MAGI."
+  },
+  {
+   "label": "Charitable gifts",
+   "detail": "itemizers deduct only gifts above 0.5% of contribution base; non-itemizers may deduct up to $1,000 ($2,000 joint) of cash gifts."
+  },
+  {
+   "label": "Schedule 1-A",
+   "detail": "qualified tips up to $25,000, overtime premium up to $12,500, car loan interest up to $10,000, and $6,000 per person age 65+."
+  },
+  {
+   "label": "QBI deduction",
+   "detail": "20% with a $400 minimum once qualified business income is at least $1,000; thresholds $201,750 single / $403,500 joint."
+  }
+ ],
+ "meta_title": "2026 Form 1040 Checklist: Documents to Gather (TY 2026)",
+ "meta_desc": "Printable 2026 Form 1040 checklist for tax year 2026 (filed 2027): income documents, deductions, credits, payments, prior-year items and due dates.",
+ "keywords": "2026 form 1040 checklist · 1040 tax return document checklist 2026",
+ "preset": "tax-1040 (12-item 1040 preset; items A-1 to D-2 match it, extras added)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-form-1040-individual-tax-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-form-1040-individual-tax-checklist.pdf",
+ "item_count": 26,
+ "section_count": 4,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

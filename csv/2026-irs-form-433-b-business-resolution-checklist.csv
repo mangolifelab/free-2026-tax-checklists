@@ -1,0 +1,26 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,A,Business information,A-1,"Legal name, EIN and entity type","state of formation, dates"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,A,Business information,A-2,"Owners, officers and authorized parties","names, titles, ownership %"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,A,Business information,A-3,Form 433-B (OIC) and Form 656,"signed, April 2026 version"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,A,Business information,A-4,Power of attorney,Form 2848 for the representative
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,A,Business information,A-5,Business activity,"nature of business, NAICS, years in operation"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,B,Financial statements,B-1,Profit and loss statement,last three months and prior year
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,B,Financial statements,B-2,Balance sheet,most recent
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,B,Financial statements,B-3,Bank statements,"last three months, every account"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,B,Financial statements,B-4,Accounts receivable aging,collection dates and amounts
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,B,Financial statements,B-5,Accounts payable aging,"vendor, amount, due date"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,C,Assets,C-1,Cash and bank balances,"checking, savings, deposits"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,C,Assets,C-2,Inventory,"item, quantity, value"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,C,Assets,C-3,"Equipment, vehicles and fixed assets","description, cost, value"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,C,Assets,C-4,Real estate and investments,"property, stocks, retirement, life insurance"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,C,Assets,C-5,Accounts receivable and notes,collectible amounts
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,D,Liabilities & payroll,D-1,Federal tax liabilities,"every period, notice and balance due"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,D,Liabilities & payroll,D-2,State and payroll taxes,"sales tax, withholding, unemployment"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,D,Liabilities & payroll,D-3,"Loans, leases and judgments",statements and payoff amounts
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,D,Liabilities & payroll,D-4,Employees,"headcount, wage report, withholding and deposits"
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,D,Liabilities & payroll,D-5,Fiduciary obligations,trust fund taxes and current deposit status
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,E,Payment proposal & compliance,E-1,Offer amount and payment option,lump sum 20% or periodic 6–24 months
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,E,Payment proposal & compliance,E-2,Source of funds,how the offer and first payment will be paid
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,E,Payment proposal & compliance,E-3,All returns filed,every required federal return
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,E,Payment proposal & compliance,E-4,Federal tax deposits,current and the last two quarters
+11,2026-irs-form-433-b-business-resolution-checklist,2026 Form 433-B (OIC) — Business Offer in Compromise Checklist,E,Payment proposal & compliance,E-5,Bankruptcy status,"open or closed cases, if any"

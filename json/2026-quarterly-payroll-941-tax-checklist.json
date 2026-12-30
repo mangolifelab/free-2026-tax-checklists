@@ -1,0 +1,196 @@
+{
+ "checklist_no": 15,
+ "slug": "2026-quarterly-payroll-941-tax-checklist",
+ "title": "2026 Form 941 — Quarterly Payroll Tax Checklist",
+ "h1": [
+  "2026 Form 941",
+  "Quarterly Payroll Tax Checklist"
+ ],
+ "lede": "The payroll records and deposit proof a client needs for each 2026 Form 941, the year-end W-2s and the Q4 deadline of February 1, 2027.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "Q4 2026 FORM 941",
+  "date": "February 1, 2027",
+  "note": "February 10 if all deposits were on time"
+ },
+ "key_date_2": {
+  "label": "2026 WAGE BASE",
+  "date": "$184,500",
+  "note": "Social Security — 6.2% each, employee and employer"
+ },
+ "facts": [
+  {
+   "label": "Social Security & Medicare",
+   "amount": "6.2% · 1.45%",
+   "note": "each for employer and employee; +0.9% Medicare over $200,000"
+  },
+  {
+   "label": "FUTA",
+   "amount": "6.0% of first $7,000",
+   "note": "credit up to 5.4% — net 0.6% ($42) per employee"
+  },
+  {
+   "label": "Deposit schedule",
+   "amount": "Monthly · Semiweekly",
+   "note": "next-day for $100,000 or more in a deposit period"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Payroll data",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Payroll registers for every pay run",
+     "detail": "gross, deductions, net, dates"
+    },
+    {
+     "id": "A-2",
+     "title": "Employee roster",
+     "detail": "SSN, hire date, state, pay rate, status"
+    },
+    {
+     "id": "A-3",
+     "title": "New hires, terminations and address changes",
+     "detail": "W-4 and I-9 on file"
+    },
+    {
+     "id": "A-4",
+     "title": "Pay stubs and voided checks",
+     "detail": "or direct deposit confirmations"
+    },
+    {
+     "id": "A-5",
+     "title": "Pay calendar and pay-period dates",
+     "detail": "2026 and 2027"
+    },
+    {
+     "id": "A-6",
+     "title": "Employee benefits",
+     "detail": "health, 401(k), HSA, dependent care"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Form 941 lines",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Wages, tips and other compensation",
+     "detail": "box 1, by month"
+    },
+    {
+     "id": "B-2",
+     "title": "Federal income tax withheld",
+     "detail": "by pay date"
+    },
+    {
+     "id": "B-3",
+     "title": "Taxable Social Security and Medicare wages",
+     "detail": "check the $184,500 wage base"
+    },
+    {
+     "id": "B-4",
+     "title": "Additional Medicare tax withheld",
+     "detail": "wages over $200,000"
+    },
+    {
+     "id": "B-5",
+     "title": "Sick pay, third-party pay and fraction of cents",
+     "detail": "if any"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Deposits & liability",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "EFTPS deposit confirmations",
+     "detail": "every deposit for the quarter"
+    },
+    {
+     "id": "C-2",
+     "title": "Deposit schedule",
+     "detail": "monthly or semiweekly, lookback period"
+    },
+    {
+     "id": "C-3",
+     "title": "$100,000 next-day rule",
+     "detail": "dates and amounts"
+    },
+    {
+     "id": "C-4",
+     "title": "Quarterly liability reconciliation",
+     "detail": "tax due vs. deposits made"
+    },
+    {
+     "id": "C-5",
+     "title": "Prior-quarter 941-X corrections",
+     "detail": "notices and adjustments"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Year-end & other filings",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "W-2 / W-3 draft",
+     "detail": "employee copies, SSN verification"
+    },
+    {
+     "id": "D-2",
+     "title": "Form 940 FUTA",
+     "detail": "wages, deposits, credit"
+    },
+    {
+     "id": "D-3",
+     "title": "State withholding and SUTA",
+     "detail": "quarterly and annual returns"
+    },
+    {
+     "id": "D-4",
+     "title": "1099-NEC and W-9s for contractors",
+     "detail": "$2,000 threshold for 2026"
+    },
+    {
+     "id": "D-5",
+     "title": "IRS and state notices",
+     "detail": "every notice and response"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Wage base",
+   "detail": "$184,500 for 2026 — withhold 6.2% Social Security up to the cap and 1.45% Medicare on all wages (plus 0.9% over $200,000)."
+  },
+  {
+   "label": "Q4 and year-end dates",
+   "detail": "February 1, 2027 for Q4 2026 Form 941, Form 940, W-2/W-3 and Form 1099-NEC (January 31 is a Sunday); February 10 for 941 and 940 if deposits were timely."
+  },
+  {
+   "label": "2027 quarter ends",
+   "detail": "Q1 2027 Form 941 is due April 30, 2027; Q2 August 2 (July 31 is a Saturday); Q3 November 1, 2027."
+  }
+ ],
+ "meta_title": "2026 Form 941 Quarterly Payroll Tax Checklist",
+ "meta_desc": "A Form 941 checklist for 2026: payroll registers, deposit proofs, the $184,500 wage base, FUTA, W-2/W-3 and the Q4 2026 due date of February 1, 2027.",
+ "keywords": "form 941 checklist 2026 · quarterly payroll tax checklist 941",
+ "preset": "payroll-audit (11-item payroll compliance preset — related, not the same list)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-quarterly-payroll-941-tax-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-quarterly-payroll-941-tax-checklist.pdf",
+ "item_count": 21,
+ "section_count": 4,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

@@ -1,0 +1,217 @@
+{
+ "checklist_no": 14,
+ "slug": "2026-year-end-bookkeeping-cleanup-catch-up-checklist",
+ "title": "2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist",
+ "h1": [
+  "2026 Year-End Bookkeeping",
+  "Cleanup & Catch-Up Checklist"
+ ],
+ "lede": "A catch-up and cleanup sweep before the 2026 return is prepared: every account reconciled, the balance sheet tied out, and the file ready for the preparer.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "FINISH BEFORE",
+  "date": "March 15, 2027",
+  "note": "1120-S and 1065 returns"
+ },
+ "key_date_2": {
+  "label": "INDIVIDUALS",
+  "date": "April 15, 2027",
+  "note": "Form 1040 and Schedule C"
+ },
+ "facts": [
+  {
+   "label": "Reconcile",
+   "amount": "All 12 months",
+   "note": "every bank, card and loan account"
+  },
+  {
+   "label": "Fixed assets",
+   "amount": "Register",
+   "note": "additions, disposals and depreciation to 12/31/2026"
+  },
+  {
+   "label": "1099-NEC",
+   "amount": "$2,000",
+   "note": "contractor threshold for 2026 — W-9s before filing"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Accounts & bank cleanup",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Bank and credit card reconciliations",
+     "detail": "all 12 months"
+    },
+    {
+     "id": "A-2",
+     "title": "Uncleared items and stale checks",
+     "detail": "prior-year list; void and reissue"
+    },
+    {
+     "id": "A-3",
+     "title": "Undeposited funds and payment clearing accounts",
+     "detail": "Stripe, PayPal, Square"
+    },
+    {
+     "id": "A-4",
+     "title": "Duplicate or miscoded transactions",
+     "detail": "review report"
+    },
+    {
+     "id": "A-5",
+     "title": "Loan and lease balances",
+     "detail": "amortization schedules"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Revenue & expense cleanup",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Uncategorized income and expenses",
+     "detail": "every line cleared"
+    },
+    {
+     "id": "B-2",
+     "title": "Owner draws vs. business expenses",
+     "detail": "personal expenses moved out"
+    },
+    {
+     "id": "B-3",
+     "title": "Missing receipts and support",
+     "detail": "client requests, 1099-K detail"
+    },
+    {
+     "id": "B-4",
+     "title": "Prepaid expenses and accruals",
+     "detail": "cut-off at 12/31/2026"
+    },
+    {
+     "id": "B-5",
+     "title": "Accounts receivable and bad debts",
+     "detail": "aging, write-offs"
+    },
+    {
+     "id": "B-6",
+     "title": "Accounts payable and accrued expenses",
+     "detail": "aging, bills received after year-end"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Balance sheet cleanup",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Inventory",
+     "detail": "physical count or valuation at 12/31/2026"
+    },
+    {
+     "id": "C-2",
+     "title": "Fixed asset register",
+     "detail": "additions, disposals, depreciation schedule"
+    },
+    {
+     "id": "C-3",
+     "title": "Sales tax payable",
+     "detail": "tie to returns filed and amounts due"
+    },
+    {
+     "id": "C-4",
+     "title": "Payroll liabilities",
+     "detail": "941s, 940, state SUTA, retirement plan"
+    },
+    {
+     "id": "C-5",
+     "title": "Equity",
+     "detail": "contributions, distributions, retained earnings, shareholder loans"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Catch-up & corrections",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Prior-year adjustments",
+     "detail": "errors and amended returns"
+    },
+    {
+     "id": "D-2",
+     "title": "Opening balance corrections",
+     "detail": "reconciling items from last year"
+    },
+    {
+     "id": "D-3",
+     "title": "Catch-up journal entries",
+     "detail": "one per month or a summary entry, with support"
+    },
+    {
+     "id": "D-4",
+     "title": "Amended payroll or sales tax filings",
+     "detail": "941-X, state corrections"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Hand-off to the preparer",
+   "items": [
+    {
+     "id": "E-1",
+     "title": "Trial balance and general ledger",
+     "detail": "year-end, all accounts"
+    },
+    {
+     "id": "E-2",
+     "title": "Financial statements and notes",
+     "detail": "profit and loss, balance sheet, cash flow"
+    },
+    {
+     "id": "E-3",
+     "title": "Closing entry log and open questions",
+     "detail": "list for the preparer"
+    },
+    {
+     "id": "E-4",
+     "title": "Fixed asset and depreciation report",
+     "detail": "by asset, as of 12/31/2026"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Bonus depreciation is back to 100%",
+   "detail": "property acquired after January 19, 2025 qualifies — make sure additions are in the fixed asset register, not expensed."
+  },
+  {
+   "label": "Mileage",
+   "detail": "72.5¢ per business mile January 1–June 30, 2026 and 76¢ July 1–December 31, 2026; catch-up clients usually have a full year of unlogged miles."
+  },
+  {
+   "label": "Contractor records",
+   "detail": "for 2026 the 1099-NEC threshold is $2,000 — pull every vendor over it before the 941/W-2/1099 season starts."
+  }
+ ],
+ "meta_title": "2026 Year-End Bookkeeping Cleanup & Catch-Up Checklist",
+ "meta_desc": "Year-end bookkeeping cleanup checklist 2026: reconcile all 12 months, clean uncategorized items, fixed assets, inventory and equity before the return.",
+ "keywords": "year end bookkeeping cleanup checklist · bookkeeping catch up checklist",
+ "preset": "none (new)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-year-end-bookkeeping-cleanup-catch-up-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-year-end-bookkeeping-cleanup-catch-up-checklist.pdf",
+ "item_count": 24,
+ "section_count": 5,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

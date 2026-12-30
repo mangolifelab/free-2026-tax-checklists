@@ -1,0 +1,212 @@
+{
+ "checklist_no": 20,
+ "slug": "2026-new-business-s-corp-onboarding-pbc-checklist",
+ "title": "2026 New Business — S Corporation Onboarding Checklist",
+ "h1": [
+  "2026 New Business",
+  "S Corporation Onboarding Checklist"
+ ],
+ "lede": "A new S corporation client's first document list — formation, S election, payroll and accounting setup — and the one-link way to collect it all.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "FORM 2553 DUE",
+  "date": "March 15, 2027",
+  "note": "for a calendar-year S election effective Jan 1, 2027"
+ },
+ "key_date_2": {
+  "label": "FIRST 1120-S",
+  "date": "March 15, 2028",
+  "note": "for the 2027 tax year"
+ },
+ "facts": [
+  {
+   "label": "Reasonable compensation",
+   "amount": "W-2 salary",
+   "note": "an owner who works in the business takes a reasonable salary before distributions"
+  },
+  {
+   "label": "2% shareholder health",
+   "amount": "W-2 box 1",
+   "note": "company-paid premiums are added to the shareholder's wages"
+  },
+  {
+   "label": "First-year filings",
+   "amount": "2553 · 1120-S · K-1s",
+   "note": "plus EIN, payroll registration, 941s and W-2s"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Formation & election",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Articles of Incorporation and state filing receipt",
+     "detail": "stamped copy"
+    },
+    {
+     "id": "A-2",
+     "title": "Form 2553 and IRS acceptance",
+     "detail": "election effective date; late relief if needed"
+    },
+    {
+     "id": "A-3",
+     "title": "Bylaws, organizational minutes and shareholder register",
+     "detail": "signed"
+    },
+    {
+     "id": "A-4",
+     "title": "EIN letter (CP 575) and state tax registrations",
+     "detail": "sales tax, withholding"
+    },
+    {
+     "id": "A-5",
+     "title": "State S corporation election or recognition",
+     "detail": "if your state requires it"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Ownership & banking",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Capital contributions and stock certificates",
+     "detail": "dates and amounts"
+    },
+    {
+     "id": "B-2",
+     "title": "Shareholder loans and advances",
+     "detail": "notes, interest rates, balances"
+    },
+    {
+     "id": "B-3",
+     "title": "Bank statements and reconciliations",
+     "detail": "every account since opening"
+    },
+    {
+     "id": "B-4",
+     "title": "Lease, contract and loan agreements",
+     "detail": "rent, equipment, lines of credit"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Payroll & compliance",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Payroll setup and first payroll register",
+     "detail": "pay date, gross, withholding"
+    },
+    {
+     "id": "C-2",
+     "title": "W-4 and I-9 for every employee and officer",
+     "detail": "on file"
+    },
+    {
+     "id": "C-3",
+     "title": "Officer compensation decision",
+     "detail": "reasonable salary analysis"
+    },
+    {
+     "id": "C-4",
+     "title": "941 deposits and state payroll filings",
+     "detail": "EFTPS confirmations"
+    },
+    {
+     "id": "C-5",
+     "title": "Workers' compensation and business insurance",
+     "detail": "policy certificates"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Accounting setup",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Chart of accounts and opening balances",
+     "detail": "trial balance as of day one"
+    },
+    {
+     "id": "D-2",
+     "title": "Accounting software and QuickBooks access",
+     "detail": "read-only or accountant user"
+    },
+    {
+     "id": "D-3",
+     "title": "Predecessor records",
+     "detail": "prior returns, depreciation, workpapers"
+    },
+    {
+     "id": "D-4",
+     "title": "Fixed assets and opening inventory",
+     "detail": "cost, date, method"
+    },
+    {
+     "id": "D-5",
+     "title": "1099-NEC and W-9s for contractors",
+     "detail": "$2,000 threshold for 2026"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "PBC Portal setup — collect it with one link",
+   "items": [
+    {
+     "id": "E-1",
+     "title": "Add the client file in PBC Portal",
+     "detail": "firm name, client name, email"
+    },
+    {
+     "id": "E-2",
+     "title": "Pick the 1120-S preset or your own onboarding list",
+     "detail": "edit the list before you send"
+    },
+    {
+     "id": "E-3",
+     "title": "Send one no-login link",
+     "detail": "the client uploads against each request"
+    },
+    {
+     "id": "E-4",
+     "title": "Turn on D-7 and D-3 reminders",
+     "detail": "accept or return each item with a reason"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Form 2553 timing",
+   "detail": "for a calendar-year S election to start January 1, 2027, Form 2553 is due by March 15, 2027 (the 15th day of the third month); late elections can request relief under Rev. Proc. 2013-30."
+  },
+  {
+   "label": "Reasonable compensation",
+   "detail": "an S corporation owner who performs services must take reasonable W-2 wages; distributions are not wages and do not count toward QBI wages."
+  },
+  {
+   "label": "First-year dates",
+   "detail": "first Form 1120-S and K-1s for the 2027 tax year are due March 15, 2028; 2026 contractor payments of $2,000 or more still need a 1099-NEC by February 1, 2027."
+  }
+ ],
+ "meta_title": "2026 New S Corporation Onboarding Checklist for Firms",
+ "meta_desc": "New S corporation onboarding checklist: Form 2553, EIN, bylaws, payroll and reasonable comp, accounting setup, and collecting documents with one link.",
+ "keywords": "s corp onboarding checklist · new s corporation client checklist",
+ "preset": "none (new — PBC Portal onboarding checklist)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-new-business-s-corp-onboarding-pbc-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-new-business-s-corp-onboarding-pbc-checklist.pdf",
+ "item_count": 23,
+ "section_count": 5,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

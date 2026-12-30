@@ -1,0 +1,227 @@
+{
+ "checklist_no": 8,
+ "slug": "2026-form-1041-trust-estate-checklist",
+ "title": "2026 Form 1041 — Trust & Estate Income Tax Checklist",
+ "h1": [
+  "2026 Form 1041",
+  "Trust & Estate Income Tax Checklist"
+ ],
+ "lede": "Governing documents, asset income and distribution records a fiduciary needs for the 2026 Form 1041 and the beneficiary K-1s.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "April 15, 2027",
+  "note": "Calendar-year trust or estate"
+ },
+ "key_date_2": {
+  "label": "EXTENSION",
+  "date": "Sept 30, 2027",
+  "note": "Form 7004 — 5½ months"
+ },
+ "facts": [
+  {
+   "label": "Estate exemption",
+   "amount": "$600",
+   "note": "trusts use $100 or $300 depending on the trust"
+  },
+  {
+   "label": "65-day rule",
+   "amount": "§663(b) election",
+   "note": "treat distributions in the first 65 days of 2027 as paid in 2026"
+  },
+  {
+   "label": "Beneficiary K-1s",
+   "amount": "Schedule K-1 (1041)",
+   "note": "furnished to beneficiaries by April 15, 2027"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Documents & authority",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Trust or estate governing instrument and amendments",
+     "detail": "signed copy"
+    },
+    {
+     "id": "A-2",
+     "title": "EIN letter and decedent's final return",
+     "detail": "Form 1310, death certificate"
+    },
+    {
+     "id": "A-3",
+     "title": "Will, probate and court orders",
+     "detail": "estate administration documents"
+    },
+    {
+     "id": "A-4",
+     "title": "Form 706 estate tax return",
+     "detail": "if filed or pending"
+    },
+    {
+     "id": "A-5",
+     "title": "Trustee changes and fiduciary letters",
+     "detail": "if any"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Assets & valuations",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Asset inventory with date-of-death values",
+     "detail": "statement per asset"
+    },
+    {
+     "id": "B-2",
+     "title": "Bank, brokerage and retirement statements",
+     "detail": "period end, every account"
+    },
+    {
+     "id": "B-3",
+     "title": "Appraisals",
+     "detail": "real estate, closely held business, collectibles"
+    },
+    {
+     "id": "B-4",
+     "title": "Forms 1099: interest, dividends, 1099-R, 1099-B, 1099-DA",
+     "detail": "every issuer"
+    },
+    {
+     "id": "B-5",
+     "title": "Partnership and S corporation K-1s",
+     "detail": "every entity"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Income & expenses",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Dividends, interest and capital gains detail",
+     "detail": "1099-INT, 1099-DIV, 1099-B"
+    },
+    {
+     "id": "C-2",
+     "title": "Rental income and expenses",
+     "detail": "Form 8825 ledger, leases"
+    },
+    {
+     "id": "C-3",
+     "title": "Business income",
+     "detail": "Schedule C or K-1 detail"
+    },
+    {
+     "id": "C-4",
+     "title": "Administrative and professional fees",
+     "detail": "trustee, attorney, executor fees"
+    },
+    {
+     "id": "C-5",
+     "title": "Depreciation, depletion and amortization",
+     "detail": "asset schedules"
+    },
+    {
+     "id": "C-6",
+     "title": "Charitable distributions",
+     "detail": "501(c)(3) receipts and amounts"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Distributions & beneficiaries",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Distribution schedule",
+     "detail": "payee, date, amount, trustee-approved"
+    },
+    {
+     "id": "D-2",
+     "title": "Beneficiary list with shares",
+     "detail": "names, SSNs, addresses, percentages"
+    },
+    {
+     "id": "D-3",
+     "title": "§663(b) 65-day election",
+     "detail": "amounts to treat as paid in 2026"
+    },
+    {
+     "id": "D-4",
+     "title": "Form 1041-T",
+     "detail": "estimated tax paid for beneficiaries"
+    },
+    {
+     "id": "D-5",
+     "title": "Accumulation distributions",
+     "detail": "Schedule J data and prior years"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Prior year & payments",
+   "items": [
+    {
+     "id": "E-1",
+     "title": "Prior-year Form 1041 and Schedule K-1s",
+     "detail": "as filed"
+    },
+    {
+     "id": "E-2",
+     "title": "2026 estimated tax payments",
+     "detail": "Form 1041-ES, dates and amounts"
+    },
+    {
+     "id": "E-3",
+     "title": "State fiduciary returns and estimates",
+     "detail": "every state filed"
+    },
+    {
+     "id": "E-4",
+     "title": "Gift or GST returns",
+     "detail": "Form 709, if any"
+    },
+    {
+     "id": "E-5",
+     "title": "IRS and state notices",
+     "detail": "every page"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Extensions",
+   "detail": "Form 7004 gives a 5½-month extension to September 30, 2027 for calendar-year trusts and estates (October 15 applies to bankruptcy estates)."
+  },
+  {
+   "label": "65-day rule",
+   "detail": "the trustee can elect under §663(b) to treat distributions made in the first 65 days of 2027 as paid on December 31, 2026 — decide before the return is filed."
+  },
+  {
+   "label": "Estate and gift",
+   "detail": "basic exclusion for 2026 decedents is $15,000,000; the annual gift exclusion is $19,000."
+  }
+ ],
+ "meta_title": "2026 Form 1041 Checklist for Trusts & Estates (2026)",
+ "meta_desc": "A 2026 Form 1041 checklist: trust and estate documents, asset income, distributions, beneficiary K-1s, the 65-day rule and the April 15, 2027 due date.",
+ "keywords": "form 1041 checklist 2026 · trust and estate tax return checklist",
+ "preset": "estate-trust (10-item administration preset — related, not the same list)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-form-1041-trust-estate-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-form-1041-trust-estate-checklist.pdf",
+ "item_count": 26,
+ "section_count": 5,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

@@ -1,0 +1,22 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,A,Payroll data,A-1,Payroll registers for every pay run,"gross, deductions, net, dates"
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,A,Payroll data,A-2,Employee roster,"SSN, hire date, state, pay rate, status"
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,A,Payroll data,A-3,"New hires, terminations and address changes",W-4 and I-9 on file
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,A,Payroll data,A-4,Pay stubs and voided checks,or direct deposit confirmations
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,A,Payroll data,A-5,Pay calendar and pay-period dates,2026 and 2027
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,A,Payroll data,A-6,Employee benefits,"health, 401(k), HSA, dependent care"
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,B,Form 941 lines,B-1,"Wages, tips and other compensation","box 1, by month"
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,B,Form 941 lines,B-2,Federal income tax withheld,by pay date
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,B,Form 941 lines,B-3,Taxable Social Security and Medicare wages,"check the $184,500 wage base"
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,B,Form 941 lines,B-4,Additional Medicare tax withheld,"wages over $200,000"
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,B,Form 941 lines,B-5,"Sick pay, third-party pay and fraction of cents",if any
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,C,Deposits & liability,C-1,EFTPS deposit confirmations,every deposit for the quarter
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,C,Deposits & liability,C-2,Deposit schedule,"monthly or semiweekly, lookback period"
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,C,Deposits & liability,C-3,"$100,000 next-day rule",dates and amounts
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,C,Deposits & liability,C-4,Quarterly liability reconciliation,tax due vs. deposits made
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,C,Deposits & liability,C-5,Prior-quarter 941-X corrections,notices and adjustments
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,D,Year-end & other filings,D-1,W-2 / W-3 draft,"employee copies, SSN verification"
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,D,Year-end & other filings,D-2,Form 940 FUTA,"wages, deposits, credit"
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,D,Year-end & other filings,D-3,State withholding and SUTA,quarterly and annual returns
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,D,Year-end & other filings,D-4,1099-NEC and W-9s for contractors,"$2,000 threshold for 2026"
+15,2026-quarterly-payroll-941-tax-checklist,2026 Form 941 — Quarterly Payroll Tax Checklist,D,Year-end & other filings,D-5,IRS and state notices,every notice and response

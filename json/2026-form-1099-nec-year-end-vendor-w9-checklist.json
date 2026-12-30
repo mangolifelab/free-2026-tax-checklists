@@ -1,0 +1,196 @@
+{
+ "checklist_no": 12,
+ "slug": "2026-form-1099-nec-year-end-vendor-w9-checklist",
+ "title": "2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist",
+ "h1": [
+  "2026 Form 1099-NEC",
+  "Year-End Vendor & W-9 Checklist"
+ ],
+ "lede": "A year-end sweep for every contractor paid $2,000 or more in 2026 — W-9s, the 1099-NEC list, corrections, and the February 1, 2027 filing dates.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "DUE TO IRS & RECIPIENT",
+  "date": "February 1, 2027",
+  "note": "January 31 is a Sunday"
+ },
+ "key_date_2": {
+  "label": "THRESHOLD",
+  "date": "$2,000",
+  "note": "payments made in 2026 — up from $600"
+ },
+ "facts": [
+  {
+   "label": "1099-NEC threshold",
+   "amount": "$2,000",
+   "note": "for 2026 payments; indexed for inflation after 2026"
+  },
+  {
+   "label": "1099-K threshold",
+   "amount": "$20,000 · 200",
+   "note": "gross payments and transactions by payment apps and marketplaces"
+  },
+  {
+   "label": "Backup withholding",
+   "amount": "24%",
+   "note": "when a W-9 or TIN is missing — deposit with Form 945"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Contractors (1099-NEC)",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Schedule of 2026 payments to every contractor",
+     "detail": "total paid, TIN, address"
+    },
+    {
+     "id": "A-2",
+     "title": "W-9 forms for contractors paid $2,000 or more in 2026",
+     "detail": "signed, current"
+    },
+    {
+     "id": "A-3",
+     "title": "W-9 forms for new vendors and contractors",
+     "detail": "before the next payment"
+    },
+    {
+     "id": "A-4",
+     "title": "Prior-year 1099-NEC copies as filed",
+     "detail": "for comparison"
+    },
+    {
+     "id": "A-5",
+     "title": "Voided or corrected 1099-NEC forms",
+     "detail": "what changed and why"
+    },
+    {
+     "id": "A-6",
+     "title": "TIN mismatch or backup withholding notices",
+     "detail": "CP2100 / B-notice records"
+    },
+    {
+     "id": "A-7",
+     "title": "Payments that are not 1099-NEC",
+     "detail": "card and PayPal payments (1099-K), incorporated vendors, merchandise"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Employees (W-2)",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Payroll register for the last 2026 pay run",
+     "detail": "gross, deductions, net"
+    },
+    {
+     "id": "B-2",
+     "title": "Year-end payroll summary and W-2/W-3 draft",
+     "detail": "all employees"
+    },
+    {
+     "id": "B-3",
+     "title": "Prior-year W-2 copies as filed",
+     "detail": "for comparison"
+    },
+    {
+     "id": "B-4",
+     "title": "Employee changes in 2026",
+     "detail": "hires, leavers, address changes, SSN check"
+    },
+    {
+     "id": "B-5",
+     "title": "Fringe benefits and imputed income",
+     "detail": "group-term life over $50,000, personal use of a vehicle"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Filings & reconciliation",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Q4 2026 Form 941 and state payroll filings",
+     "detail": "with payment confirmations"
+    },
+    {
+     "id": "C-2",
+     "title": "2026 vendor payment total from your accounting file",
+     "detail": "vendor, amount, TIN"
+    },
+    {
+     "id": "C-3",
+     "title": "Any IRS or state notice on 1099 or W-2",
+     "detail": "date and amount"
+    },
+    {
+     "id": "C-4",
+     "title": "Form 1096 or IRIS e-filing records",
+     "detail": "submission confirmation, counts"
+    },
+    {
+     "id": "C-5",
+     "title": "Form 940 and state SUTA year-end returns",
+     "detail": "wage and tax totals"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Special vendor situations",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Attorneys and law firms",
+     "detail": "gross proceeds paid — report on 1099-NEC box 1"
+    },
+    {
+     "id": "D-2",
+     "title": "Rent, royalties and prizes",
+     "detail": "report on 1099-MISC instead of 1099-NEC"
+    },
+    {
+     "id": "D-3",
+     "title": "Medical and health care payments",
+     "detail": "1099-NEC box 1"
+    },
+    {
+     "id": "D-4",
+     "title": "State information returns",
+     "detail": "some states require a separate 1099 or W-2 filing"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Threshold went up",
+   "detail": "$2,000 for 2026 payments (up from $600) for 1099-NEC and most 1099-MISC reporting; it is indexed after 2026."
+  },
+  {
+   "label": "Two dates on one day",
+   "detail": "February 1, 2027: copies to recipients and the IRS filing of Form 1099-NEC, plus W-2 and W-3 to employees and the SSA."
+  },
+  {
+   "label": "Year-end payroll",
+   "detail": "Q4 2026 Form 941 and Form 940 are due February 1, 2027 — February 10 if every deposit was made on time and in full."
+  }
+ ],
+ "meta_title": "2026 1099-NEC & W-9 Year-End Checklist (Due Feb 1, 2027)",
+ "meta_desc": "2026 1099-NEC checklist: the $2,000 contractor threshold, W-9 collection, corrections, W-2 and 941 year-end dates, and the February 1, 2027 deadline.",
+ "keywords": "1099-nec checklist 2026 · year-end 1099 vendor w-9 checklist",
+ "preset": "year-end-1099-w2 (12-item preset; A-1 to C-3 match it, extras added)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-form-1099-nec-year-end-vendor-w9-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-form-1099-nec-year-end-vendor-w9-checklist.pdf",
+ "item_count": 21,
+ "section_count": 4,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

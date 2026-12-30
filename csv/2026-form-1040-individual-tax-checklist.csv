@@ -1,0 +1,27 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,A,Income documents,A-1,W-2s from every employer,all jobs held in 2026; check box 12 codes TP and TT
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,A,Income documents,A-2,"1099 forms (NEC, INT, DIV, R, MISC, K)","every issuer; the 1099-NEC / 1099-MISC threshold is $2,000 for 2026 payments"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,A,Income documents,A-3,K-1s from partnerships and S corporations,every entity
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,A,Income documents,A-4,Brokerage and digital asset year-end statements,"1099-B, 1099-DA, realized gains and losses"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,A,Income documents,A-5,"Social Security, pension and annuity statements","SSA-1099, 1099-R, 1099-Q"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,A,Income documents,A-6,"Unemployment, state refund and other government payments","1099-G, jury duty, prizes and awards"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,A,Income documents,A-7,Rental income and expenses,"Schedule E ledger, 1099-K, rent receipts"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,A,Income documents,A-8,Foreign income and foreign account balances,1099 or account statements; see Form 8938 and FBAR
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,B,Deductions & credits,B-1,Mortgage interest (Form 1098) and property tax,"1098, 1098-E, 1098-T"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,B,Deductions & credits,B-2,Charitable contribution receipts,over $250 each; itemizers deduct only gifts above 0.5% of AGI
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,B,Deductions & credits,B-3,Childcare and education expenses,"totals for the year, provider name and tax ID"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,B,Deductions & credits,B-4,"HSA, IRA and marketplace health insurance (1095-A, 5498)",2026 amounts
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,B,Deductions & credits,B-5,Medical and dental expenses,only the part above 7.5% of AGI
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,B,Deductions & credits,B-6,Student loan interest,Form 1098-E
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,B,Deductions & credits,B-7,Schedule 1-A new deductions,"tips, overtime, car loan interest, senior $6,000 per person 65+"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,B,Deductions & credits,B-8,Dependent details,"names, SSNs, dates of birth, custody order or Form 8332"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,B,Deductions & credits,B-9,Residential clean energy credit,"solar electric, solar water heating, geothermal, battery storage — Form 5695"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,C,Payments & business,C-1,2026 estimated tax payments,all four quarters
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,C,Payments & business,C-2,"Schedule C income and expense summary, if self-employed",totals for the year
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,C,Payments & business,C-3,Prior-year overpayment applied and refunds received,amounts and dates
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,C,Payments & business,C-4,"IRA and retirement distributions, basis records","Form 8606, 1099-R"
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,D,Prior year & identity,D-1,Prior-year federal and state returns,both spouses
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,D,Prior year & identity,D-2,Photo ID and Social Security card,taxpayer and spouse
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,D,Prior year & identity,D-3,IRS or state notice from 2026,every page
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,D,Prior year & identity,D-4,Direct deposit details,bank routing and account number
+1,2026-form-1040-individual-tax-checklist,2026 Form 1040 — Individual Tax Return Checklist,D,Prior year & identity,D-5,Power of attorney and e-file authorization,Form 2848 / 8821

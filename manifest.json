@@ -1,0 +1,370 @@
+{
+ "name": "free-2026-tax-checklists",
+ "title": "Free 2026 Tax Checklists — tax year 2026 (filed in 2027)",
+ "version": "2026-12-30",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "checklists": 20,
+ "items": 474,
+ "license": "CC BY 4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "links": {
+  "checklists": "https://pbc.mangolifelab.com/checklists",
+  "free_client_portal": "https://pbc.mangolifelab.com/free-client-portal",
+  "start": "https://pbc.mangolifelab.com/start",
+  "pricing": "https://pbc.mangolifelab.com/pricing",
+  "security": "https://pbc.mangolifelab.com/security",
+  "ftc_safeguards": "https://pbc.mangolifelab.com/security/ftc-safeguards"
+ },
+ "differentiators": [
+  "No AI touches client files (no AI or OCR feature; US-jurisdiction private Cloudflare R2 and D1)",
+  "24-hour free done-for-you checklist setup from a blank checklist (no client names or PII)",
+  "Roll forward prior-year item numbers (A-1, C-3 … match PBC Portal presets)",
+  "ESIGN representation letter + hash-chained audit log PDF on every plan, Free included"
+ ],
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z",
+ "files": [
+  {
+   "path": "LICENSE",
+   "bytes": 18657,
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+  },
+  {
+   "path": "README.md",
+   "bytes": 14465,
+   "sha256": "bd0de26262e28ee71650813a6cc348f3f1fd39ff48e07e56c9fbd64d58c9fc34"
+  },
+  {
+   "path": "checklists/2026-crypto-stocks-capital-gains-tax-checklist.md",
+   "bytes": 4534,
+   "sha256": "5e08175fab603814d99615328eabe7d5716104e8d6aed453256eb4e5afa10ad2"
+  },
+  {
+   "path": "checklists/2026-ecommerce-seller-shopify-amazon-close-checklist.md",
+   "bytes": 4840,
+   "sha256": "d021b15f2983c365644a2fbd1d82c2f254a186d3ec82820801cf181c1df85a09"
+  },
+  {
+   "path": "checklists/2026-fbar-form-8938-foreign-accounts-checklist.md",
+   "bytes": 4132,
+   "sha256": "8537b525849c5df203b57542077eef0045f8a2ffe4abf628313595fe976bf08c"
+  },
+  {
+   "path": "checklists/2026-form-1040-individual-tax-checklist.md",
+   "bytes": 4945,
+   "sha256": "259bf5b06d83b2fe5a09420fcef26673d2a029b301b5bfc6b9234debdcce1cbb"
+  },
+  {
+   "path": "checklists/2026-form-1041-trust-estate-checklist.md",
+   "bytes": 4421,
+   "sha256": "d673ba349f6f9c01b672be5938293d86fa2f5aff38e4edf59798a521a171e6a0"
+  },
+  {
+   "path": "checklists/2026-form-1065-partnership-checklist.md",
+   "bytes": 4224,
+   "sha256": "ce403ff0011275bfa8facf188798745e1959925164fd583223b553ecdf8f6251"
+  },
+  {
+   "path": "checklists/2026-form-1099-nec-year-end-vendor-w9-checklist.md",
+   "bytes": 4268,
+   "sha256": "999a703045c6729b0b609f8e32666ff649adcc1ce4ac40e306cfa5281b4718f5"
+  },
+  {
+   "path": "checklists/2026-form-1120-c-corp-checklist.md",
+   "bytes": 4324,
+   "sha256": "7dfe2d8006789a339f6650f4fb3da209c55b82988043fe4ee620cba690f3e38d"
+  },
+  {
+   "path": "checklists/2026-form-1120-s-s-corp-checklist.md",
+   "bytes": 4374,
+   "sha256": "45ec6086300357fd72dcb62fe2dfc3da30768efcd6628f0556278ea9e4a9c6ab"
+  },
+  {
+   "path": "checklists/2026-form-990-nonprofit-checklist.md",
+   "bytes": 4735,
+   "sha256": "ba232811858b91acf4451d8a5a6fe09af0bfeac8856299d570ee265aececb023"
+  },
+  {
+   "path": "checklists/2026-freelancer-1099-contractor-tax-checklist.md",
+   "bytes": 4352,
+   "sha256": "16e6e0e823f6ae373a7ba0fe590edaedcd7c3773b2d60e9cb25cf11a615a7be1"
+  },
+  {
+   "path": "checklists/2026-irs-form-433-a-oic-tax-resolution-checklist.md",
+   "bytes": 4741,
+   "sha256": "873a2835d8a7d99426d5ef423ee59235280a3ea229371241318fa9a807e77c7f"
+  },
+  {
+   "path": "checklists/2026-irs-form-433-b-business-resolution-checklist.md",
+   "bytes": 4514,
+   "sha256": "8e3ca3eb6ff4595d88627992a34dae8cc3db795d67184d360e91cb8f97fdbf41"
+  },
+  {
+   "path": "checklists/2026-monthly-bookkeeping-close-checklist.md",
+   "bytes": 3880,
+   "sha256": "5b4d7cf6efa88eeeb14c872e34cac2c262f8e861220ecb34fe0e1d951af5c8b5"
+  },
+  {
+   "path": "checklists/2026-new-business-s-corp-onboarding-pbc-checklist.md",
+   "bytes": 4684,
+   "sha256": "c1f1007b935286de7e27a8b49f649468ee74a04462a74d40a271649957d65ffe"
+  },
+  {
+   "path": "checklists/2026-quarterly-payroll-941-tax-checklist.md",
+   "bytes": 4012,
+   "sha256": "2b8e8da9e435bf0acc16ed74327f5f151019bdc4d44aec0661b236acab619be1"
+  },
+  {
+   "path": "checklists/2026-real-estate-agent-tax-deduction-checklist.md",
+   "bytes": 4417,
+   "sha256": "ecb83e2b70c9774b93307b71f071a548a4a971121a0160a8db0885bcc02d8cb3"
+  },
+  {
+   "path": "checklists/2026-schedule-c-sole-proprietor-checklist.md",
+   "bytes": 4409,
+   "sha256": "a881dc65a3b03a09354a1a6ba5a783dcb9591b36c992aa08064e68791bb34125"
+  },
+  {
+   "path": "checklists/2026-schedule-e-rental-property-checklist.md",
+   "bytes": 4142,
+   "sha256": "81c25e386ed675f0a2dc0160fc374aaed4aabeb26f16e616c8961bc74541ff10"
+  },
+  {
+   "path": "checklists/2026-year-end-bookkeeping-cleanup-catch-up-checklist.md",
+   "bytes": 4447,
+   "sha256": "6e7c70cbf4b03b7a23e5d00b40710ea90f304e20f6fb00d0bcadaeb1dbc1baa5"
+  },
+  {
+   "path": "csv/2026-crypto-stocks-capital-gains-tax-checklist.csv",
+   "bytes": 4722,
+   "sha256": "0afb0c742fde445e423e6e6fa5c90fafa6a699854caaee346232141a4eb90e0d"
+  },
+  {
+   "path": "csv/2026-ecommerce-seller-shopify-amazon-close-checklist.csv",
+   "bytes": 5998,
+   "sha256": "0f385ff6e8af1ad7b86efee451064ba1b3feff91005d7655d144aea8a23ba512"
+  },
+  {
+   "path": "csv/2026-fbar-form-8938-foreign-accounts-checklist.csv",
+   "bytes": 3973,
+   "sha256": "00e21297c5899a8c8d803c30c44653da68e316134f5805ffa7a6302d48547bdd"
+  },
+  {
+   "path": "csv/2026-form-1040-individual-tax-checklist.csv",
+   "bytes": 5087,
+   "sha256": "115dbb4ed7e5d3c06fd0802ddfa4258eceea71bed4aef4f1bb720ba0e838cf4d"
+  },
+  {
+   "path": "csv/2026-form-1041-trust-estate-checklist.csv",
+   "bytes": 4796,
+   "sha256": "d07b9b5f4c84545867e4d0a7a39463e47b3a3b3a41cfb5df034347a413eb98ec"
+  },
+  {
+   "path": "csv/2026-form-1065-partnership-checklist.csv",
+   "bytes": 4030,
+   "sha256": "166f7df8a2630205679d1e98b7cdd1d565646066639b171bfa53c54a8603e54f"
+  },
+  {
+   "path": "csv/2026-form-1099-nec-year-end-vendor-w9-checklist.csv",
+   "bytes": 4331,
+   "sha256": "ffe25948e0aff19c2040dc1390d3a4634e9bd09767bfc73c605609c833691b2c"
+  },
+  {
+   "path": "csv/2026-form-1120-c-corp-checklist.csv",
+   "bytes": 4311,
+   "sha256": "d9143267b87e0a4129aad56369c50f674c46392b91155e41b3abe69795b788cf"
+  },
+  {
+   "path": "csv/2026-form-1120-s-s-corp-checklist.csv",
+   "bytes": 4408,
+   "sha256": "89b5bfbcf91ee294f4e6e2f8d48282ded3f63ad7b9be0b92f18d10a39e54c5d8"
+  },
+  {
+   "path": "csv/2026-form-990-nonprofit-checklist.csv",
+   "bytes": 5025,
+   "sha256": "ab94c148dbf7682c7ae2be133d45add5bca6500fe7fa690d78b47faf3fe51568"
+  },
+  {
+   "path": "csv/2026-freelancer-1099-contractor-tax-checklist.csv",
+   "bytes": 4572,
+   "sha256": "e36bd24fb89d5daa2e507a6f728a679be784155aebef3fa22e5906742601d0a4"
+  },
+  {
+   "path": "csv/2026-irs-form-433-a-oic-tax-resolution-checklist.csv",
+   "bytes": 5386,
+   "sha256": "3f36f3b237042b188435e4ccc3450fda8224ad04c70018778bdc4ac098331dcf"
+  },
+  {
+   "path": "csv/2026-irs-form-433-b-business-resolution-checklist.csv",
+   "bytes": 5123,
+   "sha256": "3a82a0cd1c9dbf8c269fa852fe4d11a79b7c4928038020db1700be6cc8d8b447"
+  },
+  {
+   "path": "csv/2026-monthly-bookkeeping-close-checklist.csv",
+   "bytes": 3788,
+   "sha256": "7d3c979b3650c69a0e582ff4caf60ba24a1434114410747f58f706f2cfe961b2"
+  },
+  {
+   "path": "csv/2026-new-business-s-corp-onboarding-pbc-checklist.csv",
+   "bytes": 4834,
+   "sha256": "b19db57bcbc8fd2213fd6c51b5b448b995097d81249c35ff7e1289e63af32c4f"
+  },
+  {
+   "path": "csv/2026-quarterly-payroll-941-tax-checklist.csv",
+   "bytes": 3743,
+   "sha256": "d2d7f247d3d518434c5fc70b82da1c844800435602f961224924d8f9cb71b1e4"
+  },
+  {
+   "path": "csv/2026-real-estate-agent-tax-deduction-checklist.csv",
+   "bytes": 4916,
+   "sha256": "c2d0c696f248d1fcfa6bbac295663c66ff4baffb4766d635a9472d7ab31617da"
+  },
+  {
+   "path": "csv/2026-schedule-c-sole-proprietor-checklist.csv",
+   "bytes": 4561,
+   "sha256": "400dc615168af3810d4fb788f908b6c0af30257e8cdf8f09ef14772915f06884"
+  },
+  {
+   "path": "csv/2026-schedule-e-rental-property-checklist.csv",
+   "bytes": 3890,
+   "sha256": "444aae0f0ee8b86da2bd384e74a40958f971cfb52c70f478f2c3443c70b78ef5"
+  },
+  {
+   "path": "csv/2026-year-end-bookkeeping-cleanup-catch-up-checklist.csv",
+   "bytes": 5038,
+   "sha256": "4cbf2984d0a745c556629274ee3af7956b2d4bcd60ee121d5b734da0238f7c08"
+  },
+  {
+   "path": "csv/all-checklist-items.csv",
+   "bytes": 151959,
+   "sha256": "7682ce6f84e2a806bdb7ef4593c0912bc4d6b492ee266a22ef180f50fd65e93d"
+  },
+  {
+   "path": "json/2026-crypto-stocks-capital-gains-tax-checklist.json",
+   "bytes": 5947,
+   "sha256": "b14900c3705add9b30db2cc8660b571d392830f783b8609acf89fda8ed29afa8"
+  },
+  {
+   "path": "json/2026-ecommerce-seller-shopify-amazon-close-checklist.json",
+   "bytes": 6430,
+   "sha256": "2f9961bf94de1c7ef490dcf25a0f80553ff78c91b0d92fc26b84a24ef29ebfbb"
+  },
+  {
+   "path": "json/2026-fbar-form-8938-foreign-accounts-checklist.json",
+   "bytes": 5291,
+   "sha256": "0723909e99a835a521626f0463cb5fca9fc99ee381474c71cde619f7da357125"
+  },
+  {
+   "path": "json/2026-form-1040-individual-tax-checklist.json",
+   "bytes": 6517,
+   "sha256": "1f49e531f4ee4142f94e992eb52755ab4809ef6b7453322d467f60608df4153c"
+  },
+  {
+   "path": "json/2026-form-1041-trust-estate-checklist.json",
+   "bytes": 5996,
+   "sha256": "ed90b46c13211f1e748d64941dbe685c821b2ebd1e0ed21ec5d10af71a806bf7"
+  },
+  {
+   "path": "json/2026-form-1065-partnership-checklist.json",
+   "bytes": 5590,
+   "sha256": "e899f464da7624237de86d2547b910d7ac82587081e93bbbceeba2c339b82b9c"
+  },
+  {
+   "path": "json/2026-form-1099-nec-year-end-vendor-w9-checklist.json",
+   "bytes": 5561,
+   "sha256": "0229176116ea80d8802ad373a094ebd399086637c4eb02ed135253714f530732"
+  },
+  {
+   "path": "json/2026-form-1120-c-corp-checklist.json",
+   "bytes": 5684,
+   "sha256": "57b66b1b0f562e97fdd83cefe4fa05b5a89441622e01da8d0854e60f5c780a7c"
+  },
+  {
+   "path": "json/2026-form-1120-s-s-corp-checklist.json",
+   "bytes": 5775,
+   "sha256": "3b4e7a674a8b96ee4daa4152518c27f4a79232ea73e424e8eb6bb501c9419cde"
+  },
+  {
+   "path": "json/2026-form-990-nonprofit-checklist.json",
+   "bytes": 6401,
+   "sha256": "ce759841ee0cdc2553f9c1aa8de4c2d53686135d614847e9ac080c2b8b438f42"
+  },
+  {
+   "path": "json/2026-freelancer-1099-contractor-tax-checklist.json",
+   "bytes": 5770,
+   "sha256": "8488c6d7a9845ef3831d37bf2fbc2a94667fa3ac148b94289b8aad768678f131"
+  },
+  {
+   "path": "json/2026-irs-form-433-a-oic-tax-resolution-checklist.json",
+   "bytes": 6230,
+   "sha256": "7a4f9cb80906f7bbe156fd2394b45d2a08b24526d2d09256ebb5892309746c19"
+  },
+  {
+   "path": "json/2026-irs-form-433-b-business-resolution-checklist.json",
+   "bytes": 5962,
+   "sha256": "403982c6004fd22c9df5b69c2a8e6d8fed19648fd561aa39a23343399dbc084b"
+  },
+  {
+   "path": "json/2026-monthly-bookkeeping-close-checklist.json",
+   "bytes": 5222,
+   "sha256": "c157937f3caec3f091d1135df67b92a0ef08e77d291aec6ee7b30fe1b3d8e638"
+  },
+  {
+   "path": "json/2026-new-business-s-corp-onboarding-pbc-checklist.json",
+   "bytes": 6067,
+   "sha256": "e84c4b6b4144175ba14fad806713d6505f0fe6403a93406649c3467b0bddacb7"
+  },
+  {
+   "path": "json/2026-quarterly-payroll-941-tax-checklist.json",
+   "bytes": 5320,
+   "sha256": "9bdeb69ae14a40643605de5d0d46be96142d92d2bf74d165910cba919c8c3e0d"
+  },
+  {
+   "path": "json/2026-real-estate-agent-tax-deduction-checklist.json",
+   "bytes": 5931,
+   "sha256": "cb7dca220150beff6abc5ad3f534b2a17e758834dac405a9595e178988e0b5c2"
+  },
+  {
+   "path": "json/2026-schedule-c-sole-proprietor-checklist.json",
+   "bytes": 5799,
+   "sha256": "dfe0885c68cb5422ce32a2665f45b5637a7b64993f00ce5d1acb8c99158444f9"
+  },
+  {
+   "path": "json/2026-schedule-e-rental-property-checklist.json",
+   "bytes": 5412,
+   "sha256": "ec67fb979f7163b97d1caeb0c9c0f6bae05d4e807dbd3af9a2bb76aeba95c0dd"
+  },
+  {
+   "path": "json/2026-year-end-bookkeeping-cleanup-catch-up-checklist.json",
+   "bytes": 5841,
+   "sha256": "6fcad9f0ea151189d98f818485e01117d1adb8cecf93d02db4ea709affce5b8c"
+  },
+  {
+   "path": "json/index.json",
+   "bytes": 15393,
+   "sha256": "95063b018a3ac31719c0bee6241237481490e7615b3b03f0c9f76f8f30e80c97"
+  },
+  {
+   "path": "scripts/verify_pack.py",
+   "bytes": 2532,
+   "sha256": "c7d7bd6d81d7379cb94b99943122d19cf9f4a5da52e970d1ce344e0f57b53a9a"
+  },
+  {
+   "path": "tracker/2026-tax-checklist-tracker.csv",
+   "bytes": 100743,
+   "sha256": "8f6b50f1da40533381333be51012723b36fe13c29d318c123d8cffc7df6ae7c1"
+  },
+  {
+   "path": "tracker/2026-tax-checklist-tracker.xlsx",
+   "bytes": 118369,
+   "sha256": "e549eda0c5bad250da3915ef699217216a447cc324c4de517a75410bfad58b34"
+  },
+  {
+   "path": "tracker/README.md",
+   "bytes": 1714,
+   "sha256": "6cdc84a1d8020fed737385f3e56f39034bde0017e0ef4f1372c6aa2f910e5328"
+  }
+ ]
+}

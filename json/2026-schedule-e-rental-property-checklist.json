@@ -1,0 +1,196 @@
+{
+ "checklist_no": 6,
+ "slug": "2026-schedule-e-rental-property-checklist",
+ "title": "2026 Schedule E — Rental Property Tax Checklist",
+ "h1": [
+  "2026 Schedule E",
+  "Rental Property Tax Checklist"
+ ],
+ "lede": "Records for rental real estate on Schedule E — income, expenses, depreciation, passive losses and the 2026 figures to have at your desk.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "April 15, 2027",
+  "note": "Schedule E with Form 1040"
+ },
+ "key_date_2": {
+  "label": "EXTENSION",
+  "date": "Oct 15, 2027",
+  "note": "Form 4868 — extend filing, not payment"
+ },
+ "facts": [
+  {
+   "label": "Residential depreciation",
+   "amount": "27.5 years",
+   "note": "straight-line on the building; land is never depreciated"
+  },
+  {
+   "label": "Rental loss allowance",
+   "amount": "$25,000",
+   "note": "phases out between $100,000 and $150,000 of MAGI"
+  },
+  {
+   "label": "Sale of a rental",
+   "amount": "25% recapture",
+   "note": "unrecaptured §1250 gain on the building is taxed at up to 25%"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Property & ownership",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Closing statement for each property bought or sold",
+     "detail": "settlement statement"
+    },
+    {
+     "id": "A-2",
+     "title": "Cost basis and land allocation",
+     "detail": "purchase price, county appraisal, closing costs"
+    },
+    {
+     "id": "A-3",
+     "title": "Capital improvements in 2026",
+     "detail": "invoices, dates, permits, photos"
+    },
+    {
+     "id": "A-4",
+     "title": "Ownership and title changes",
+     "detail": "deeds, LLC formation, gifts, inheritance"
+    },
+    {
+     "id": "A-5",
+     "title": "Prior depreciation schedules",
+     "detail": "as filed, to continue the right basis"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Income",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Rent received and rent rolls",
+     "detail": "monthly or annual ledger"
+    },
+    {
+     "id": "B-2",
+     "title": "1099-K and platform statements",
+     "detail": "Airbnb, VRBO, payment apps"
+    },
+    {
+     "id": "B-3",
+     "title": "Deposits, fees and other income",
+     "detail": "security deposits kept, application, pet, laundry, late fees"
+    },
+    {
+     "id": "B-4",
+     "title": "Personal use and rented days",
+     "detail": "for the home-sharing allocation"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Expenses",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Mortgage interest (Form 1098)",
+     "detail": "every property in 2026"
+    },
+    {
+     "id": "C-2",
+     "title": "Property tax statements",
+     "detail": "county and school district"
+    },
+    {
+     "id": "C-3",
+     "title": "Insurance premiums",
+     "detail": "landlord, flood, umbrella"
+    },
+    {
+     "id": "C-4",
+     "title": "Repairs and maintenance",
+     "detail": "receipts; improvements kept separate"
+    },
+    {
+     "id": "C-5",
+     "title": "Management, HOA and association fees",
+     "detail": "statements"
+    },
+    {
+     "id": "C-6",
+     "title": "Utilities, internet, cleaning and supplies",
+     "detail": "by property"
+    },
+    {
+     "id": "C-7",
+     "title": "Advertising, travel, legal and accounting fees",
+     "detail": "by property"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Depreciation, losses & sale",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Form 4562 and asset additions",
+     "detail": "appliances, roof, HVAC, furniture"
+    },
+    {
+     "id": "D-2",
+     "title": "Prior-year Form 8582 passive loss carryovers",
+     "detail": "allowed and suspended losses"
+    },
+    {
+     "id": "D-3",
+     "title": "At-risk and real estate professional records",
+     "detail": "hours log, Form 6198"
+    },
+    {
+     "id": "D-4",
+     "title": "Sale of a rental property",
+     "detail": "1099-S, closing statement, Form 4797, Form 8824"
+    },
+    {
+     "id": "D-5",
+     "title": "Active participation record",
+     "detail": "management decisions and services"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Bonus depreciation",
+   "detail": "100% bonus depreciation applies to qualifying 5-, 7- and 15-year property acquired after Jan 19, 2025 — appliances, furniture, land improvements."
+  },
+  {
+   "label": "Mileage",
+   "detail": "72.5¢ per business mile January 1–June 30, 2026 and 76¢ July 1–December 31, 2026 for trips to the property."
+  },
+  {
+   "label": "Charitable or casualty",
+   "detail": "itemized charitable rules now carry a 0.5% AGI floor; keep casualty and theft records separate on Form 4684."
+  }
+ ],
+ "meta_title": "2026 Schedule E Rental Property Tax Checklist (2026)",
+ "meta_desc": "Rental property records for 2026 Schedule E: income, expenses, 27.5-year depreciation, the $25,000 passive loss allowance and the 2027 due date.",
+ "keywords": "schedule e rental property checklist · rental property tax deductions checklist 2026",
+ "preset": "none (new)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-schedule-e-rental-property-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-schedule-e-rental-property-checklist.pdf",
+ "item_count": 21,
+ "section_count": 4,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

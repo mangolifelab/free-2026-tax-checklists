@@ -1,0 +1,27 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,A,Personal information,A-1,Form 656 and Form 433-A (OIC),"signed, April 2026 version"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,A,Personal information,A-2,Identification,"photo ID, SSN, date of birth, marital status"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,A,Personal information,A-3,Household members and dependents,"names, ages, relationship"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,A,Personal information,A-4,Address and contact details,"years at address, phone, email"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,A,Personal information,A-5,Prior offer or installment agreement history,"dates, amounts, outcomes"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,B,Income,B-1,Wages and salaries,"last three months of pay stubs, year-to-date"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,B,Income,B-2,Self-employment income,"Schedule C, profit and loss, last three months"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,B,Income,B-3,"Social Security, pension and retirement income","SSA-1099, 1099-R"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,B,Income,B-4,"Rental, interest, dividends and other income",statements
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,B,Income,B-5,Household income,"spouse and other earners, proof of amounts"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,C,Expenses,C-1,Housing,"rent or mortgage statement, property tax, insurance"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,C,Expenses,C-2,Utilities,"electric, gas, water, trash, phone, internet"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,C,Expenses,C-3,Transportation and vehicle,"loan or lease, insurance, fuel, maintenance"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,C,Expenses,C-4,"Food, clothing and personal care",monthly amounts
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,C,Expenses,C-5,Health care,"insurance premiums, out-of-pocket medical, prescriptions"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,C,Expenses,C-6,Court-ordered payments and child care,orders and payment records
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,D,Assets,D-1,Cash and bank accounts,last three months of statements for every account
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,D,Assets,D-2,Retirement accounts,"IRA, 401(k), pension, current values"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,D,Assets,D-3,Real estate and vehicles,"statements, valuations, loan balances"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,D,Assets,D-4,Investments and life insurance,"brokerage, bonds, cash surrender value"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,D,Assets,D-5,"Business assets, if self-employed","equipment, inventory, receivables"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,E,Liabilities & the offer,E-1,Federal tax debt,"every year, notice and amount owed"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,E,Liabilities & the offer,E-2,Other taxes and debts,"state, credit cards, loans, medical bills"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,E,Liabilities & the offer,E-3,Payment option,"lump sum (20%) or periodic (6–24 months), proposed amount"
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,E,Liabilities & the offer,E-4,Source of funds,how the offer and first payment will be paid
+10,2026-irs-form-433-a-oic-tax-resolution-checklist,2026 Form 433-A (OIC) — Individual Offer in Compromise Checklist,E,Liabilities & the offer,E-5,Compliance,"all returns filed, current estimated tax, no open bankruptcy"

@@ -1,0 +1,211 @@
+{
+ "checklist_no": 5,
+ "slug": "2026-schedule-c-sole-proprietor-checklist",
+ "title": "2026 Schedule C — Sole Proprietor Tax Checklist",
+ "h1": [
+  "2026 Schedule C",
+  "Sole Proprietor Tax Checklist"
+ ],
+ "lede": "Income, expenses, vehicle and home-office records a sole proprietor needs for Schedule C, Schedule SE and the 1040.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "April 15, 2027",
+  "note": "Schedule C with Form 1040"
+ },
+ "key_date_2": {
+  "label": "EXTENSION",
+  "date": "Oct 15, 2027",
+  "note": "Form 4868 — extend filing, not payment"
+ },
+ "facts": [
+  {
+   "label": "Self-employment tax",
+   "amount": "15.3%",
+   "note": "12.4% Social Security to $184,500 + 2.9% Medicare"
+  },
+  {
+   "label": "2026 mileage",
+   "amount": "72.5¢ · 76¢",
+   "note": "Jan 1–Jun 30 · Jul 1–Dec 31 per business mile"
+  },
+  {
+   "label": "QBI deduction",
+   "amount": "20%",
+   "note": "thresholds $201,750 single / $403,500 joint"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Business income",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Gross receipts and sales summary",
+     "detail": "2026 totals by month or invoice"
+    },
+    {
+     "id": "A-2",
+     "title": "1099-NEC and 1099-MISC forms",
+     "detail": "the 2026 reporting threshold is $2,000"
+    },
+    {
+     "id": "A-3",
+     "title": "1099-K and payment app statements",
+     "detail": "PayPal, Stripe, Venmo, Square; $20,000 and 200 transactions threshold"
+    },
+    {
+     "id": "A-4",
+     "title": "Cash and check receipts log",
+     "detail": "deposits into the business bank account"
+    },
+    {
+     "id": "A-5",
+     "title": "Other business income",
+     "detail": "interest, rents, scrap, commissions"
+    },
+    {
+     "id": "A-6",
+     "title": "Returns, allowances and cost of goods",
+     "detail": "if inventory is sold"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Business expenses",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Advertising and marketing",
+     "detail": "ads, website, flyers, sponsorships"
+    },
+    {
+     "id": "B-2",
+     "title": "Car and truck expenses",
+     "detail": "miles or actual costs, plus parking and tolls"
+    },
+    {
+     "id": "B-3",
+     "title": "Commissions and contract labor",
+     "detail": "with W-9s and 1099-NEC copies"
+    },
+    {
+     "id": "B-4",
+     "title": "Depreciation and §179",
+     "detail": "Form 4562, asset list, purchase dates"
+    },
+    {
+     "id": "B-5",
+     "title": "Insurance",
+     "detail": "liability, malpractice, business property — not health"
+    },
+    {
+     "id": "B-6",
+     "title": "Office expense, supplies and software",
+     "detail": "receipts and subscriptions"
+    },
+    {
+     "id": "B-7",
+     "title": "Rent, utilities and repairs",
+     "detail": "storefront, equipment, storage"
+    },
+    {
+     "id": "B-8",
+     "title": "Travel, meals (50%) and professional development",
+     "detail": "receipts and business purpose"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Deductions with records",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Home office",
+     "detail": "Form 8829: square footage, rent or mortgage interest, utilities"
+    },
+    {
+     "id": "C-2",
+     "title": "Vehicle mileage log",
+     "detail": "dates, miles, destinations and business purpose"
+    },
+    {
+     "id": "C-3",
+     "title": "Legal and professional fees",
+     "detail": "attorney, accountant, bookkeeping"
+    },
+    {
+     "id": "C-4",
+     "title": "Taxes and licenses",
+     "detail": "business licenses, permits, professional dues"
+    },
+    {
+     "id": "C-5",
+     "title": "Retirement plan contributions",
+     "detail": "SEP-IRA, Solo 401(k), plan statement"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Other 1040 items",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Self-employed health insurance",
+     "detail": "premiums paid for you and your family"
+    },
+    {
+     "id": "D-2",
+     "title": "HSA contributions",
+     "detail": "2026 limit $4,400 self / $8,750 family"
+    },
+    {
+     "id": "D-3",
+     "title": "Estimated tax payments",
+     "detail": "all four quarters for 2026"
+    },
+    {
+     "id": "D-4",
+     "title": "Prior-year return and depreciation schedules",
+     "detail": "as filed"
+    },
+    {
+     "id": "D-5",
+     "title": "Business details",
+     "detail": "EIN or SSN, business name, NAICS code, accounting method"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Mileage went up mid-year",
+   "detail": "business miles are 72.5¢ from January 1 to June 30, 2026 and 76¢ from July 1 to December 31, 2026 — a log with dates, not just a total."
+  },
+  {
+   "label": "1099 reporting",
+   "detail": "1099-NEC / 1099-MISC threshold is $2,000 for 2026 payments; 1099-K is back to more than $20,000 and 200 transactions."
+  },
+  {
+   "label": "QBI",
+   "detail": "20% deduction with a $400 minimum once qualified business income reaches $1,000; thresholds $201,750 single / $403,500 joint."
+  }
+ ],
+ "meta_title": "2026 Schedule C Checklist: Sole Proprietor Tax Documents",
+ "meta_desc": "2026 Schedule C checklist: income forms, deductible expenses, mileage at 72.5¢/76¢, home office, SE tax and QBI for sole proprietors filing in 2027.",
+ "keywords": "2026 schedule c checklist · sole proprietor tax checklist 2026",
+ "preset": "none (new)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-schedule-c-sole-proprietor-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-schedule-c-sole-proprietor-checklist.pdf",
+ "item_count": 24,
+ "section_count": 4,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

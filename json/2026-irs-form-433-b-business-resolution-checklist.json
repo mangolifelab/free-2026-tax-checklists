@@ -1,0 +1,222 @@
+{
+ "checklist_no": 11,
+ "slug": "2026-irs-form-433-b-business-resolution-checklist",
+ "title": "2026 Form 433-B (OIC) — Business Offer in Compromise Checklist",
+ "h1": [
+  "2026 Form 433-B (OIC)",
+  "Business Offer in Compromise Checklist"
+ ],
+ "lede": "What a business client must document to file Form 656 with Form 433-B (OIC) — company income, assets, liabilities and the payment proposal.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "SUBMIT",
+  "date": "With Form 656",
+  "note": "Any time — filed with the IRS offer unit"
+ },
+ "key_date_2": {
+  "label": "APPLICATION FEE",
+  "date": "$205",
+  "note": "Paid with the offer; waived only for qualifying individuals"
+ },
+ "facts": [
+  {
+   "label": "Lump sum option",
+   "amount": "20% with offer",
+   "note": "balance paid in 5 or fewer payments within 5 months of acceptance"
+  },
+  {
+   "label": "Periodic payment",
+   "amount": "6–24 months",
+   "note": "initial payment with the offer, then monthly while reviewed"
+  },
+  {
+   "label": "Form 656-B",
+   "amount": "The OIC booklet",
+   "note": "the package: Form 656, 433-A (OIC) and 433-B (OIC)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Business information",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Legal name, EIN and entity type",
+     "detail": "state of formation, dates"
+    },
+    {
+     "id": "A-2",
+     "title": "Owners, officers and authorized parties",
+     "detail": "names, titles, ownership %"
+    },
+    {
+     "id": "A-3",
+     "title": "Form 433-B (OIC) and Form 656",
+     "detail": "signed, April 2026 version"
+    },
+    {
+     "id": "A-4",
+     "title": "Power of attorney",
+     "detail": "Form 2848 for the representative"
+    },
+    {
+     "id": "A-5",
+     "title": "Business activity",
+     "detail": "nature of business, NAICS, years in operation"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Financial statements",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Profit and loss statement",
+     "detail": "last three months and prior year"
+    },
+    {
+     "id": "B-2",
+     "title": "Balance sheet",
+     "detail": "most recent"
+    },
+    {
+     "id": "B-3",
+     "title": "Bank statements",
+     "detail": "last three months, every account"
+    },
+    {
+     "id": "B-4",
+     "title": "Accounts receivable aging",
+     "detail": "collection dates and amounts"
+    },
+    {
+     "id": "B-5",
+     "title": "Accounts payable aging",
+     "detail": "vendor, amount, due date"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Assets",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Cash and bank balances",
+     "detail": "checking, savings, deposits"
+    },
+    {
+     "id": "C-2",
+     "title": "Inventory",
+     "detail": "item, quantity, value"
+    },
+    {
+     "id": "C-3",
+     "title": "Equipment, vehicles and fixed assets",
+     "detail": "description, cost, value"
+    },
+    {
+     "id": "C-4",
+     "title": "Real estate and investments",
+     "detail": "property, stocks, retirement, life insurance"
+    },
+    {
+     "id": "C-5",
+     "title": "Accounts receivable and notes",
+     "detail": "collectible amounts"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Liabilities & payroll",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Federal tax liabilities",
+     "detail": "every period, notice and balance due"
+    },
+    {
+     "id": "D-2",
+     "title": "State and payroll taxes",
+     "detail": "sales tax, withholding, unemployment"
+    },
+    {
+     "id": "D-3",
+     "title": "Loans, leases and judgments",
+     "detail": "statements and payoff amounts"
+    },
+    {
+     "id": "D-4",
+     "title": "Employees",
+     "detail": "headcount, wage report, withholding and deposits"
+    },
+    {
+     "id": "D-5",
+     "title": "Fiduciary obligations",
+     "detail": "trust fund taxes and current deposit status"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Payment proposal & compliance",
+   "items": [
+    {
+     "id": "E-1",
+     "title": "Offer amount and payment option",
+     "detail": "lump sum 20% or periodic 6–24 months"
+    },
+    {
+     "id": "E-2",
+     "title": "Source of funds",
+     "detail": "how the offer and first payment will be paid"
+    },
+    {
+     "id": "E-3",
+     "title": "All returns filed",
+     "detail": "every required federal return"
+    },
+    {
+     "id": "E-4",
+     "title": "Federal tax deposits",
+     "detail": "current and the last two quarters"
+    },
+    {
+     "id": "E-5",
+     "title": "Bankruptcy status",
+     "detail": "open or closed cases, if any"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Who files it",
+   "detail": "a corporation, partnership or multi-member LLC submitting an offer files Form 433-B (OIC) with Form 656; an owner or officer who is personally liable also files Form 433-A (OIC)."
+  },
+  {
+   "label": "Payments",
+   "detail": "20% of a lump-sum offer with the application, or the first periodic payment; monthly payments continue while the offer is reviewed."
+  },
+  {
+   "label": "Deposits first",
+   "detail": "an employer must be current on federal tax deposits for the current quarter and the two preceding quarters for an offer to be considered."
+  }
+ ],
+ "meta_title": "2026 Form 433-B (OIC) Checklist: Offer in Compromise",
+ "meta_desc": "What a business needs for Form 433-B (OIC): income statements, assets, liabilities, payroll compliance and the lump-sum or periodic payment options.",
+ "keywords": "form 433-b oic checklist · business offer in compromise checklist",
+ "preset": "none (new)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-irs-form-433-b-business-resolution-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-irs-form-433-b-business-resolution-checklist.pdf",
+ "item_count": 25,
+ "section_count": 5,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

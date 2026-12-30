@@ -1,0 +1,22 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,A,Contractors (1099-NEC),A-1,Schedule of 2026 payments to every contractor,"total paid, TIN, address"
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,A,Contractors (1099-NEC),A-2,"W-9 forms for contractors paid $2,000 or more in 2026","signed, current"
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,A,Contractors (1099-NEC),A-3,W-9 forms for new vendors and contractors,before the next payment
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,A,Contractors (1099-NEC),A-4,Prior-year 1099-NEC copies as filed,for comparison
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,A,Contractors (1099-NEC),A-5,Voided or corrected 1099-NEC forms,what changed and why
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,A,Contractors (1099-NEC),A-6,TIN mismatch or backup withholding notices,CP2100 / B-notice records
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,A,Contractors (1099-NEC),A-7,Payments that are not 1099-NEC,"card and PayPal payments (1099-K), incorporated vendors, merchandise"
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,B,Employees (W-2),B-1,Payroll register for the last 2026 pay run,"gross, deductions, net"
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,B,Employees (W-2),B-2,Year-end payroll summary and W-2/W-3 draft,all employees
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,B,Employees (W-2),B-3,Prior-year W-2 copies as filed,for comparison
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,B,Employees (W-2),B-4,Employee changes in 2026,"hires, leavers, address changes, SSN check"
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,B,Employees (W-2),B-5,Fringe benefits and imputed income,"group-term life over $50,000, personal use of a vehicle"
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,C,Filings & reconciliation,C-1,Q4 2026 Form 941 and state payroll filings,with payment confirmations
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,C,Filings & reconciliation,C-2,2026 vendor payment total from your accounting file,"vendor, amount, TIN"
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,C,Filings & reconciliation,C-3,Any IRS or state notice on 1099 or W-2,date and amount
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,C,Filings & reconciliation,C-4,Form 1096 or IRIS e-filing records,"submission confirmation, counts"
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,C,Filings & reconciliation,C-5,Form 940 and state SUTA year-end returns,wage and tax totals
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,D,Special vendor situations,D-1,Attorneys and law firms,gross proceeds paid — report on 1099-NEC box 1
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,D,Special vendor situations,D-2,"Rent, royalties and prizes",report on 1099-MISC instead of 1099-NEC
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,D,Special vendor situations,D-3,Medical and health care payments,1099-NEC box 1
+12,2026-form-1099-nec-year-end-vendor-w9-checklist,2026 Form 1099-NEC — Year-End Vendor & W-9 Checklist,D,Special vendor situations,D-4,State information returns,some states require a separate 1099 or W-2 filing

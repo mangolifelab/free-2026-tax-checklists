@@ -1,0 +1,25 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,A,Business income,A-1,Gross receipts and sales summary,2026 totals by month or invoice
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,A,Business income,A-2,1099-NEC and 1099-MISC forms,"the 2026 reporting threshold is $2,000"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,A,Business income,A-3,1099-K and payment app statements,"PayPal, Stripe, Venmo, Square; $20,000 and 200 transactions threshold"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,A,Business income,A-4,Cash and check receipts log,deposits into the business bank account
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,A,Business income,A-5,Other business income,"interest, rents, scrap, commissions"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,A,Business income,A-6,"Returns, allowances and cost of goods",if inventory is sold
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,B,Business expenses,B-1,Advertising and marketing,"ads, website, flyers, sponsorships"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,B,Business expenses,B-2,Car and truck expenses,"miles or actual costs, plus parking and tolls"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,B,Business expenses,B-3,Commissions and contract labor,with W-9s and 1099-NEC copies
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,B,Business expenses,B-4,Depreciation and §179,"Form 4562, asset list, purchase dates"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,B,Business expenses,B-5,Insurance,"liability, malpractice, business property — not health"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,B,Business expenses,B-6,"Office expense, supplies and software",receipts and subscriptions
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,B,Business expenses,B-7,"Rent, utilities and repairs","storefront, equipment, storage"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,B,Business expenses,B-8,"Travel, meals (50%) and professional development",receipts and business purpose
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,C,Deductions with records,C-1,Home office,"Form 8829: square footage, rent or mortgage interest, utilities"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,C,Deductions with records,C-2,Vehicle mileage log,"dates, miles, destinations and business purpose"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,C,Deductions with records,C-3,Legal and professional fees,"attorney, accountant, bookkeeping"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,C,Deductions with records,C-4,Taxes and licenses,"business licenses, permits, professional dues"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,C,Deductions with records,C-5,Retirement plan contributions,"SEP-IRA, Solo 401(k), plan statement"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,D,Other 1040 items,D-1,Self-employed health insurance,premiums paid for you and your family
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,D,Other 1040 items,D-2,HSA contributions,"2026 limit $4,400 self / $8,750 family"
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,D,Other 1040 items,D-3,Estimated tax payments,all four quarters for 2026
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,D,Other 1040 items,D-4,Prior-year return and depreciation schedules,as filed
+5,2026-schedule-c-sole-proprietor-checklist,2026 Schedule C — Sole Proprietor Tax Checklist,D,Other 1040 items,D-5,Business details,"EIN or SSN, business name, NAICS code, accounting method"

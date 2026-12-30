@@ -1,0 +1,206 @@
+{
+ "checklist_no": 2,
+ "slug": "2026-form-1120-s-s-corp-checklist",
+ "title": "2026 Form 1120-S — S Corporation Tax Return Checklist",
+ "h1": [
+  "2026 Form 1120-S",
+  "S Corporation Tax Return Checklist"
+ ],
+ "lede": "What an S corporation client sends before the 1120-S and K-1s are prepared — financials, payroll, shareholder basis and the prior year.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "March 15, 2027",
+  "note": "Calendar-year S corporation"
+ },
+ "key_date_2": {
+  "label": "EXTENSION",
+  "date": "Sept 15, 2027",
+  "note": "Form 7004 — extend filing, not payment"
+ },
+ "facts": [
+  {
+   "label": "QBI thresholds",
+   "amount": "$201,750 · $403,500",
+   "note": "single · joint; 20% deduction with wage and property limits above"
+  },
+  {
+   "label": "Section 179",
+   "amount": "$2,560,000",
+   "note": "with 100% bonus depreciation for property acquired after Jan 19, 2025"
+  },
+  {
+   "label": "Shareholder health",
+   "amount": "2%+ owners",
+   "note": "company-paid premiums are added to the officer's W-2 box 1 wages"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Financial statements",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "2026 trial balance and general ledger",
+     "detail": "year-end, all accounts"
+    },
+    {
+     "id": "A-2",
+     "title": "Bank statements and reconciliations, all accounts",
+     "detail": "Jan to Dec 2026"
+    },
+    {
+     "id": "A-3",
+     "title": "Accounts receivable aging",
+     "detail": "as of 12/31/2026"
+    },
+    {
+     "id": "A-4",
+     "title": "Accounts payable aging and open bills",
+     "detail": "as of 12/31/2026"
+    },
+    {
+     "id": "A-5",
+     "title": "Fixed asset register, 2026 additions and disposals",
+     "detail": "date, cost, method"
+    },
+    {
+     "id": "A-6",
+     "title": "Inventory count or valuation, if any",
+     "detail": "as of 12/31/2026"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Payroll & officers",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Payroll registers and W-2/W-3 copies for 2026",
+     "detail": "employees and officers"
+    },
+    {
+     "id": "B-2",
+     "title": "Form 941s and state payroll filings for 2026",
+     "detail": "all four quarters"
+    },
+    {
+     "id": "B-3",
+     "title": "Company-paid health insurance for 2% shareholders",
+     "detail": "amounts for 2026"
+    },
+    {
+     "id": "B-4",
+     "title": "Officer compensation and reasonable compensation analysis",
+     "detail": "salary compared with distributions"
+    },
+    {
+     "id": "B-5",
+     "title": "1099-NEC forms and W-9s for contractors",
+     "detail": "$2,000 threshold for 2026 payments"
+    },
+    {
+     "id": "B-6",
+     "title": "Retirement plan report",
+     "detail": "401(k) deferrals, employer match, profit sharing"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Balance sheet & shareholders",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Shareholder distributions and loans in 2026",
+     "detail": "date, amount, account"
+    },
+    {
+     "id": "C-2",
+     "title": "Loan statements and shareholder basis worksheet",
+     "detail": "as of 12/31/2026"
+    },
+    {
+     "id": "C-3",
+     "title": "2026 estimated payments and prior-year extension payment",
+     "detail": "dates and amounts"
+    },
+    {
+     "id": "C-4",
+     "title": "Shareholder changes in 2026",
+     "detail": "ownership %, transfers, redemptions"
+    },
+    {
+     "id": "C-5",
+     "title": "Schedule L, M-1 and M-2 support",
+     "detail": "book–tax differences, AAA and OAA"
+    },
+    {
+     "id": "C-6",
+     "title": "Built-in gains or capital loss carryforwards",
+     "detail": "prior Schedule D, §1374 data"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Prior year & reports",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Prior-year 1120-S, K-1s and state returns",
+     "detail": "as filed"
+    },
+    {
+     "id": "D-2",
+     "title": "State apportionment and nexus data",
+     "detail": "every state where business was done in 2026"
+    },
+    {
+     "id": "D-3",
+     "title": "Form 2553 and IRS acceptance",
+     "detail": "plus any late-election relief"
+    },
+    {
+     "id": "D-4",
+     "title": "Credits and related filings",
+     "detail": "Form 6765 R&D, Form 5884 WOTC, W-2 verification"
+    },
+    {
+     "id": "D-5",
+     "title": "IRS and state notices received in 2026",
+     "detail": "every page"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Section 179 and bonus",
+   "detail": "$2,560,000 expensing limit for 2026 and 100% bonus depreciation on qualifying property acquired after Jan 19, 2025."
+  },
+  {
+   "label": "QBI at the top",
+   "detail": "20% deduction above $201,750 single / $403,500 joint is limited by W-2 wages and property; plus a $400 minimum deduction from 2026."
+  },
+  {
+   "label": "1099-NEC",
+   "detail": "contractors paid $2,000 or more in 2026 need a 1099-NEC (W-9 on file); files are due February 1, 2027."
+  }
+ ],
+ "meta_title": "2026 Form 1120-S Checklist (Tax Year 2026)",
+ "meta_desc": "A 2026 Form 1120-S checklist: financial statements, payroll, officer comp, shareholder basis, K-1s, 2026 QBI thresholds and the March 15, 2027 due date.",
+ "keywords": "2026 form 1120-s checklist · s corp tax return checklist 2026",
+ "preset": "scorp-1120s (13-item preset; A-1 to D-2 match it, extras added)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-form-1120-s-s-corp-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-form-1120-s-s-corp-checklist.pdf",
+ "item_count": 23,
+ "section_count": 4,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

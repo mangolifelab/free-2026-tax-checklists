@@ -1,0 +1,25 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,A,Accounts & bank cleanup,A-1,Bank and credit card reconciliations,all 12 months
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,A,Accounts & bank cleanup,A-2,Uncleared items and stale checks,prior-year list; void and reissue
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,A,Accounts & bank cleanup,A-3,Undeposited funds and payment clearing accounts,"Stripe, PayPal, Square"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,A,Accounts & bank cleanup,A-4,Duplicate or miscoded transactions,review report
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,A,Accounts & bank cleanup,A-5,Loan and lease balances,amortization schedules
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,B,Revenue & expense cleanup,B-1,Uncategorized income and expenses,every line cleared
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,B,Revenue & expense cleanup,B-2,Owner draws vs. business expenses,personal expenses moved out
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,B,Revenue & expense cleanup,B-3,Missing receipts and support,"client requests, 1099-K detail"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,B,Revenue & expense cleanup,B-4,Prepaid expenses and accruals,cut-off at 12/31/2026
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,B,Revenue & expense cleanup,B-5,Accounts receivable and bad debts,"aging, write-offs"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,B,Revenue & expense cleanup,B-6,Accounts payable and accrued expenses,"aging, bills received after year-end"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,C,Balance sheet cleanup,C-1,Inventory,physical count or valuation at 12/31/2026
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,C,Balance sheet cleanup,C-2,Fixed asset register,"additions, disposals, depreciation schedule"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,C,Balance sheet cleanup,C-3,Sales tax payable,tie to returns filed and amounts due
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,C,Balance sheet cleanup,C-4,Payroll liabilities,"941s, 940, state SUTA, retirement plan"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,C,Balance sheet cleanup,C-5,Equity,"contributions, distributions, retained earnings, shareholder loans"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,D,Catch-up & corrections,D-1,Prior-year adjustments,errors and amended returns
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,D,Catch-up & corrections,D-2,Opening balance corrections,reconciling items from last year
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,D,Catch-up & corrections,D-3,Catch-up journal entries,"one per month or a summary entry, with support"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,D,Catch-up & corrections,D-4,Amended payroll or sales tax filings,"941-X, state corrections"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,E,Hand-off to the preparer,E-1,Trial balance and general ledger,"year-end, all accounts"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,E,Hand-off to the preparer,E-2,Financial statements and notes,"profit and loss, balance sheet, cash flow"
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,E,Hand-off to the preparer,E-3,Closing entry log and open questions,list for the preparer
+14,2026-year-end-bookkeeping-cleanup-catch-up-checklist,2026 Year-End Bookkeeping — Cleanup & Catch-Up Checklist,E,Hand-off to the preparer,E-4,Fixed asset and depreciation report,"by asset, as of 12/31/2026"

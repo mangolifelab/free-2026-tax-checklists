@@ -1,0 +1,217 @@
+{
+ "checklist_no": 19,
+ "slug": "2026-crypto-stocks-capital-gains-tax-checklist",
+ "title": "2026 Crypto & Stocks — Capital Gains Tax Checklist",
+ "h1": [
+  "2026 Crypto & Stocks",
+  "Capital Gains Tax Checklist"
+ ],
+ "lede": "Every statement and transaction list an investor needs for Schedule D and Form 8949 in 2026 — including the first year brokers report digital asset basis.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "April 15, 2027",
+  "note": "Form 1040, Schedule D, Form 8949"
+ },
+ "key_date_2": {
+  "label": "CAPITAL LOSS LIMIT",
+  "date": "$3,000",
+  "note": "per year ($1,500 married filing separately)"
+ },
+ "facts": [
+  {
+   "label": "1099-DA in 2026",
+   "amount": "Proceeds + basis",
+   "note": "brokers report basis for digital assets acquired after 2025 and held with the same broker"
+  },
+  {
+   "label": "Long-term",
+   "amount": "Over 1 year",
+   "note": "0 / 15 / 20% rates; 3.8% NIIT above $200,000 / $250,000"
+  },
+  {
+   "label": "Noncovered assets",
+   "amount": "You supply the basis",
+   "note": "assets acquired before 2026 or held outside the broker"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Brokerage & exchange statements",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Form 1099-B",
+     "detail": "equities, options, funds from every broker"
+    },
+    {
+     "id": "A-2",
+     "title": "Form 1099-DA",
+     "detail": "digital asset proceeds and basis from every broker"
+    },
+    {
+     "id": "A-3",
+     "title": "Form 1099-INT and 1099-DIV",
+     "detail": "interest and dividends"
+    },
+    {
+     "id": "A-4",
+     "title": "Year-end statements",
+     "detail": "every brokerage, exchange, custodian"
+    },
+    {
+     "id": "A-5",
+     "title": "Cost basis and lot selection records",
+     "detail": "historical lots and transfers"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Digital asset transactions",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Sales and trades of crypto",
+     "detail": "date, amount, proceeds, cost"
+    },
+    {
+     "id": "B-2",
+     "title": "Wallet-to-wallet transfers",
+     "detail": "for basis tracking, not a sale"
+    },
+    {
+     "id": "B-3",
+     "title": "Staking, mining, airdrops and hard forks",
+     "detail": "rewards counted as income"
+    },
+    {
+     "id": "B-4",
+     "title": "NFTs, DeFi and liquidity",
+     "detail": "income, fees, disposals"
+    },
+    {
+     "id": "B-5",
+     "title": "Stablecoin and payment transactions",
+     "detail": "spending crypto is a disposition"
+    },
+    {
+     "id": "B-6",
+     "title": "Foreign exchange accounts",
+     "detail": "FBAR and Form 8938 checks"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Stocks & funds",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Sales and exchanges",
+     "detail": "date acquired, date sold, proceeds, cost"
+    },
+    {
+     "id": "C-2",
+     "title": "Wash sale adjustments",
+     "detail": "notices from brokers, 30-day rule"
+    },
+    {
+     "id": "C-3",
+     "title": "Dividends: ordinary and qualified",
+     "detail": "1099-DIV"
+    },
+    {
+     "id": "C-4",
+     "title": "RSU, ESPP, stock options and ISOs",
+     "detail": "1099-B, Form 3921, 3922"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Losses, basis & carryovers",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Capital loss carryforward",
+     "detail": "prior-year Schedule D worksheet"
+    },
+    {
+     "id": "D-2",
+     "title": "$3,000 loss limit",
+     "detail": "excess carries to next year"
+    },
+    {
+     "id": "D-3",
+     "title": "Return of capital and K-1 distributions",
+     "detail": "1099-DIV box 3, K-1"
+    },
+    {
+     "id": "D-4",
+     "title": "Inherited or gifted assets",
+     "detail": "step-up basis, gift basis records"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Reporting & other items",
+   "items": [
+    {
+     "id": "E-1",
+     "title": "Form 8949 detail",
+     "detail": "description, date acquired, date sold, proceeds, basis"
+    },
+    {
+     "id": "E-2",
+     "title": "Schedule D",
+     "detail": "short-term and long-term summary"
+    },
+    {
+     "id": "E-3",
+     "title": "Prior-year return and Form 8949",
+     "detail": "as filed"
+    },
+    {
+     "id": "E-4",
+     "title": "Investment expenses and interest",
+     "detail": "margin interest, advisory fees"
+    },
+    {
+     "id": "E-5",
+     "title": "State return and residency",
+     "detail": "state capital gain treatment"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "1099-DA basis starts in 2026",
+   "detail": "brokers report cost basis for covered digital assets — those acquired after 2025 and held in the same custodial account; older or transferred lots need your own basis."
+  },
+  {
+   "label": "Securities wash sales do not apply to crypto",
+   "detail": "the 30-day wash sale rule covers stocks, options and funds — not digital assets — so realized crypto losses are not disallowed for repurchases."
+  },
+  {
+   "label": "Loss limit",
+   "detail": "$3,000 of net capital loss can offset ordinary income each year ($1,500 married filing separately); the rest carries forward."
+  }
+ ],
+ "meta_title": "2026 Crypto & Stocks Capital Gains Tax Checklist (1099-DA)",
+ "meta_desc": "2026 capital gains tax checklist: 1099-B, the new 1099-DA basis reporting, Schedule D and Form 8949, the $3,000 loss limit and staking income records.",
+ "keywords": "crypto tax checklist 2026 · capital gains tax checklist 1099-da 1099-b",
+ "preset": "none (new)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-crypto-stocks-capital-gains-tax-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-crypto-stocks-capital-gains-tax-checklist.pdf",
+ "item_count": 24,
+ "section_count": 5,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

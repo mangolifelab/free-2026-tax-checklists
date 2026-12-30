@@ -1,0 +1,196 @@
+{
+ "checklist_no": 13,
+ "slug": "2026-monthly-bookkeeping-close-checklist",
+ "title": "2026 Monthly Bookkeeping — Month-End Close Checklist",
+ "h1": [
+  "2026 Monthly Bookkeeping",
+  "Month-End Close Checklist"
+ ],
+ "lede": "The recurring documents and close steps for a small-business bookkeeping client — from bank statements to a locked, reconciled month.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "CADENCE",
+  "date": "Every month",
+  "note": "Close by the 10th business day"
+ },
+ "key_date_2": {
+  "label": "FIRST ASK",
+  "date": "Bank statements",
+  "note": "every account, month-end PDF"
+ },
+ "facts": [
+  {
+   "label": "2026 mileage",
+   "amount": "72.5¢ · 76¢",
+   "note": "business rate: Jan 1–Jun 30 · Jul 1–Dec 31"
+  },
+  {
+   "label": "Receipts threshold",
+   "amount": "Over $75",
+   "note": "keep the receipt and the business purpose"
+  },
+  {
+   "label": "1099-NEC threshold",
+   "amount": "$2,000",
+   "note": "2026 contractor payments — collect the W-9 during the year"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Banking",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Bank statements for all accounts",
+     "detail": "month-end PDF, every account"
+    },
+    {
+     "id": "A-2",
+     "title": "Credit card statements and CSV exports",
+     "detail": "all cards, month-end"
+    },
+    {
+     "id": "A-3",
+     "title": "Bank and credit card reconciliations",
+     "detail": "completed and signed"
+    },
+    {
+     "id": "A-4",
+     "title": "Loan and lease statements",
+     "detail": "month-end balances"
+    },
+    {
+     "id": "A-5",
+     "title": "Petty cash and undeposited funds",
+     "detail": "counts and receipts"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Revenue & receivables",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Sales register and processor statements",
+     "detail": "Stripe, Square, PayPal"
+    },
+    {
+     "id": "B-2",
+     "title": "Customer invoices and AR aging",
+     "detail": "as of month-end"
+    },
+    {
+     "id": "B-3",
+     "title": "Refunds, chargebacks and credits",
+     "detail": "supporting detail"
+    },
+    {
+     "id": "B-4",
+     "title": "Deposits in transit and deferred revenue",
+     "detail": "list with dates"
+    },
+    {
+     "id": "B-5",
+     "title": "Sales tax collected and remitted",
+     "detail": "returns and payment confirmations"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Spend & payables",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Receipts over $75",
+     "detail": "photo or PDF"
+    },
+    {
+     "id": "C-2",
+     "title": "Vendor invoices and bills",
+     "detail": "paid and unpaid"
+    },
+    {
+     "id": "C-3",
+     "title": "Accounts payable aging",
+     "detail": "as of month-end"
+    },
+    {
+     "id": "C-4",
+     "title": "Expense reports and card receipts",
+     "detail": "with business purpose"
+    },
+    {
+     "id": "C-5",
+     "title": "Recurring subscriptions and leases",
+     "detail": "new or changed items"
+    },
+    {
+     "id": "C-6",
+     "title": "Contractor payments and W-9s",
+     "detail": "$2,000 threshold for 1099-NEC"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Payroll & close",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Payroll summary reports",
+     "detail": "gross, taxes, net by employee"
+    },
+    {
+     "id": "D-2",
+     "title": "Payroll tax filings and deposits",
+     "detail": "941, state, 401(k)"
+    },
+    {
+     "id": "D-3",
+     "title": "Prior-month reconciliation and trial balance",
+     "detail": "from your last close"
+    },
+    {
+     "id": "D-4",
+     "title": "Journal entries",
+     "detail": "depreciation, prepaid, accruals, inventory"
+    },
+    {
+     "id": "D-5",
+     "title": "Financial statements and budget vs. actual",
+     "detail": "PDF package for the owner"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Mileage mid-year change",
+   "detail": "the 2026 business rate is 72.5¢ through June 30 and 76¢ from July 1 — a log with dates is the only reliable support."
+  },
+  {
+   "label": "1099-NEC floor",
+   "detail": "for 2026 payments the threshold is $2,000 — flag new contractors during the year so a W-9 is on file before January."
+  },
+  {
+   "label": "Cut-off",
+   "detail": "accrue December bills received after year-end and keep prepaid items out of the month's expenses."
+  }
+ ],
+ "meta_title": "2026 Monthly Bookkeeping Close Checklist (Month-End)",
+ "meta_desc": "A month-end bookkeeping close checklist: bank reconciliations, sales and processor reports, receipts over $75, payables, payroll and financial statements.",
+ "keywords": "monthly bookkeeping close checklist · month end close checklist bookkeeping",
+ "preset": "bookkeeping-monthly (8-item preset; items A-1 to D-2 match it, extras added)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-monthly-bookkeeping-close-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-monthly-bookkeeping-close-checklist.pdf",
+ "item_count": 21,
+ "section_count": 4,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

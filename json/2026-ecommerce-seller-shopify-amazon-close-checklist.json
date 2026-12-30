@@ -1,0 +1,232 @@
+{
+ "checklist_no": 16,
+ "slug": "2026-ecommerce-seller-shopify-amazon-close-checklist",
+ "title": "2026 E-Commerce Seller Close — Shopify & Amazon Bookkeeping Checklist",
+ "h1": [
+  "2026 E-Commerce Seller Close",
+  "Shopify & Amazon Bookkeeping Checklist"
+ ],
+ "lede": "The marketplace and Shopify reports an e-commerce seller needs each month and at year-end — sales, fees, inventory, sales tax and payout reconciliation.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "MONTHLY CLOSE",
+  "date": "Each month",
+  "note": "settlement and payout reports"
+ },
+ "key_date_2": {
+  "label": "YEAR-END",
+  "date": "Before the return",
+  "note": "1099-K, inventory, sales tax by state"
+ },
+ "facts": [
+  {
+   "label": "1099-K",
+   "amount": "$20,000 · 200",
+   "note": "federal threshold; some states require lower amounts"
+  },
+  {
+   "label": "Marketplace sales tax",
+   "amount": "Facilitator",
+   "note": "Amazon, Walmart and others collect where required — Shopify may not"
+  },
+  {
+   "label": "Inventory",
+   "amount": "Beginning + purchases − ending",
+   "note": "equals cost of goods sold on Schedule C"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Marketplace & platform reports",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Amazon Seller Central",
+     "detail": "date-range sales, settlement and fee reports"
+    },
+    {
+     "id": "A-2",
+     "title": "Shopify",
+     "detail": "payout reports, order export, Shopify Payments fees"
+    },
+    {
+     "id": "A-3",
+     "title": "eBay, Etsy, Walmart, TikTok Shop",
+     "detail": "sales and payout reports"
+    },
+    {
+     "id": "A-4",
+     "title": "Payment processors",
+     "detail": "PayPal, Stripe, Square statements"
+    },
+    {
+     "id": "A-5",
+     "title": "Form 1099-K",
+     "detail": "every platform that issued one"
+    },
+    {
+     "id": "A-6",
+     "title": "Amazon FBA reports",
+     "detail": "inventory, reimbursements, removals, storage"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Revenue reconciliation",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Gross sales by channel",
+     "detail": "Shopify, Amazon, other marketplaces"
+    },
+    {
+     "id": "B-2",
+     "title": "Refunds, returns and chargebacks",
+     "detail": "with dates and order numbers"
+    },
+    {
+     "id": "B-3",
+     "title": "Shipping income and shipping costs",
+     "detail": "charged vs. paid"
+    },
+    {
+     "id": "B-4",
+     "title": "Sales tax collected and remitted",
+     "detail": "by state and marketplace"
+    },
+    {
+     "id": "B-5",
+     "title": "Gift cards, store credit and deferred revenue",
+     "detail": "liability at year-end"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Fees & cost of goods",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Referral, fulfillment and storage fees",
+     "detail": "Amazon fee reports"
+    },
+    {
+     "id": "C-2",
+     "title": "Advertising and PPC",
+     "detail": "Amazon Ads, Shopify ads, social"
+    },
+    {
+     "id": "C-3",
+     "title": "Subscription and app fees",
+     "detail": "Shopify plan, plugins, software"
+    },
+    {
+     "id": "C-4",
+     "title": "Inventory valuation",
+     "detail": "beginning and ending, by SKU or location"
+    },
+    {
+     "id": "C-5",
+     "title": "Product costs and landed cost",
+     "detail": "purchases, freight, duties, packaging"
+    },
+    {
+     "id": "C-6",
+     "title": "Shrink, damages and write-downs",
+     "detail": "unsellable and disposed stock"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Sales tax & nexus",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "State nexus list",
+     "detail": "economic thresholds by state (commonly $100,000 or 200 sales)"
+    },
+    {
+     "id": "D-2",
+     "title": "Marketplace facilitator sales by state",
+     "detail": "who collected and remitted"
+    },
+    {
+     "id": "D-3",
+     "title": "Sales tax returns filed",
+     "detail": "12 months: state, period and amount"
+    },
+    {
+     "id": "D-4",
+     "title": "Exemption and resale certificates",
+     "detail": "wholesale customers"
+    },
+    {
+     "id": "D-5",
+     "title": "State tax notices",
+     "detail": "every notice, every page"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Banking, assets & other",
+   "items": [
+    {
+     "id": "E-1",
+     "title": "Business bank and loan statements",
+     "detail": "Amazon loans, reserves, merchant cash advances"
+    },
+    {
+     "id": "E-2",
+     "title": "Fixed assets and equipment",
+     "detail": "date, cost, depreciation"
+    },
+    {
+     "id": "E-3",
+     "title": "Contractors and VA payments",
+     "detail": "W-9s, 1099-NEC at $2,000"
+    },
+    {
+     "id": "E-4",
+     "title": "Prior-year return and depreciation schedule",
+     "detail": "as filed"
+    },
+    {
+     "id": "E-5",
+     "title": "Home office and business use",
+     "detail": "Form 8829, mileage log"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "1099-K is back to the high threshold",
+   "detail": "more than $20,000 and more than 200 transactions for federal reporting — but you still report all income; some states have lower thresholds."
+  },
+  {
+   "label": "Marketplace vs. direct sales",
+   "detail": "marketplaces collect sales tax where they are the facilitator; a Shopify store selling into a state with economic nexus usually has to register and collect itself."
+  },
+  {
+   "label": "Inventory is a deduction only when sold",
+   "detail": "beginning inventory + purchases − ending inventory = cost of goods sold; count or value stock at 12/31/2026."
+  }
+ ],
+ "meta_title": "2026 Shopify & Amazon Seller Bookkeeping Close Checklist",
+ "meta_desc": "E-commerce close checklist for Shopify and Amazon sellers: payout reports, fees, inventory and COGS, sales tax by state, 1099-K and year-end cleanup.",
+ "keywords": "ecommerce bookkeeping checklist · shopify amazon seller tax checklist 2026",
+ "preset": "ecommerce-sales-tax (9-item preset — related, not the same list)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-ecommerce-seller-shopify-amazon-close-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-ecommerce-seller-shopify-amazon-close-checklist.pdf",
+ "item_count": 27,
+ "section_count": 5,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

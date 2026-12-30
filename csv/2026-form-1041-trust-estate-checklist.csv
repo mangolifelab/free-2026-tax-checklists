@@ -1,0 +1,27 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,A,Documents & authority,A-1,Trust or estate governing instrument and amendments,signed copy
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,A,Documents & authority,A-2,EIN letter and decedent's final return,"Form 1310, death certificate"
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,A,Documents & authority,A-3,"Will, probate and court orders",estate administration documents
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,A,Documents & authority,A-4,Form 706 estate tax return,if filed or pending
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,A,Documents & authority,A-5,Trustee changes and fiduciary letters,if any
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,B,Assets & valuations,B-1,Asset inventory with date-of-death values,statement per asset
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,B,Assets & valuations,B-2,"Bank, brokerage and retirement statements","period end, every account"
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,B,Assets & valuations,B-3,Appraisals,"real estate, closely held business, collectibles"
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,B,Assets & valuations,B-4,"Forms 1099: interest, dividends, 1099-R, 1099-B, 1099-DA",every issuer
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,B,Assets & valuations,B-5,Partnership and S corporation K-1s,every entity
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,C,Income & expenses,C-1,"Dividends, interest and capital gains detail","1099-INT, 1099-DIV, 1099-B"
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,C,Income & expenses,C-2,Rental income and expenses,"Form 8825 ledger, leases"
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,C,Income & expenses,C-3,Business income,Schedule C or K-1 detail
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,C,Income & expenses,C-4,Administrative and professional fees,"trustee, attorney, executor fees"
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,C,Income & expenses,C-5,"Depreciation, depletion and amortization",asset schedules
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,C,Income & expenses,C-6,Charitable distributions,501(c)(3) receipts and amounts
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,D,Distributions & beneficiaries,D-1,Distribution schedule,"payee, date, amount, trustee-approved"
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,D,Distributions & beneficiaries,D-2,Beneficiary list with shares,"names, SSNs, addresses, percentages"
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,D,Distributions & beneficiaries,D-3,§663(b) 65-day election,amounts to treat as paid in 2026
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,D,Distributions & beneficiaries,D-4,Form 1041-T,estimated tax paid for beneficiaries
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,D,Distributions & beneficiaries,D-5,Accumulation distributions,Schedule J data and prior years
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,E,Prior year & payments,E-1,Prior-year Form 1041 and Schedule K-1s,as filed
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,E,Prior year & payments,E-2,2026 estimated tax payments,"Form 1041-ES, dates and amounts"
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,E,Prior year & payments,E-3,State fiduciary returns and estimates,every state filed
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,E,Prior year & payments,E-4,Gift or GST returns,"Form 709, if any"
+8,2026-form-1041-trust-estate-checklist,2026 Form 1041 — Trust & Estate Income Tax Checklist,E,Prior year & payments,E-5,IRS and state notices,every page

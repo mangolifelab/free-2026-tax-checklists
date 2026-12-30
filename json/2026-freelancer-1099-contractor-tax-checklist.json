@@ -1,0 +1,217 @@
+{
+ "checklist_no": 18,
+ "slug": "2026-freelancer-1099-contractor-tax-checklist",
+ "title": "2026 Freelancer Tax — 1099 Contractor Checklist",
+ "h1": [
+  "2026 Freelancer Tax",
+  "1099 Contractor Checklist"
+ ],
+ "lede": "For independent contractors and freelancers filing Schedule C: income forms, business expenses, estimated tax, retirement and the 2026 numbers that matter.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "April 15, 2027",
+  "note": "Form 1040 and Schedule C"
+ },
+ "key_date_2": {
+  "label": "EXTENSION",
+  "date": "Oct 15, 2027",
+  "note": "Form 4868 — pay by April 15"
+ },
+ "facts": [
+  {
+   "label": "Self-employment tax",
+   "amount": "15.3%",
+   "note": "12.4% Social Security to $184,500 + 2.9% Medicare"
+  },
+  {
+   "label": "Estimated tax safe harbor",
+   "amount": "90% / 100%",
+   "note": "of this year's tax, or 110% of last year's if AGI over $150,000"
+  },
+  {
+   "label": "401(k) deferral",
+   "amount": "$24,500",
+   "note": "2026 elective deferral; +$8,000 catch-up at 50+"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Income",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "1099-NEC forms",
+     "detail": "every client — $2,000 threshold for 2026"
+    },
+    {
+     "id": "A-2",
+     "title": "1099-MISC, 1099-K and platform statements",
+     "detail": "Upwork, Fiverr, PayPal"
+    },
+    {
+     "id": "A-3",
+     "title": "Invoices issued and payments received",
+     "detail": "totals by client"
+    },
+    {
+     "id": "A-4",
+     "title": "W-2 or part-time job income",
+     "detail": "if employed too"
+    },
+    {
+     "id": "A-5",
+     "title": "Other income",
+     "detail": "interest, dividends, crypto, royalties"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Business expenses",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Software and subscriptions",
+     "detail": "editing, design, hosting, AI tools"
+    },
+    {
+     "id": "B-2",
+     "title": "Equipment",
+     "detail": "computer, camera, furniture; §179 or depreciation"
+    },
+    {
+     "id": "B-3",
+     "title": "Office supplies and phone / internet",
+     "detail": "business use share"
+    },
+    {
+     "id": "B-4",
+     "title": "Professional development",
+     "detail": "courses, books, certifications, conferences"
+    },
+    {
+     "id": "B-5",
+     "title": "Insurance and fees",
+     "detail": "liability, professional dues, bank fees"
+    },
+    {
+     "id": "B-6",
+     "title": "Subcontractors",
+     "detail": "W-9s and 1099-NEC ($2,000 for 2026)"
+    },
+    {
+     "id": "B-7",
+     "title": "Advertising, website and portfolio hosting",
+     "detail": "invoices"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Vehicle & home office",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Mileage log",
+     "detail": "dates, miles, destinations, business purpose (72.5¢ / 76¢)"
+    },
+    {
+     "id": "C-2",
+     "title": "Vehicle costs",
+     "detail": "parking, tolls, actual expenses if you use the actual method"
+    },
+    {
+     "id": "C-3",
+     "title": "Home office",
+     "detail": "Form 8829: square footage, rent or mortgage interest, utilities"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Retirement, health & taxes",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "SEP-IRA or Solo 401(k) contributions",
+     "detail": "plan statement, deduction limits"
+    },
+    {
+     "id": "D-2",
+     "title": "Self-employed health insurance",
+     "detail": "premiums paid for you and family"
+    },
+    {
+     "id": "D-3",
+     "title": "HSA contributions",
+     "detail": "$4,400 self / $8,750 family for 2026"
+    },
+    {
+     "id": "D-4",
+     "title": "Estimated tax payments",
+     "detail": "Apr 15, Jun 15, Sep 15 2026; Jan 15, 2027"
+    },
+    {
+     "id": "D-5",
+     "title": "Prior-year return and depreciation schedule",
+     "detail": "as filed"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Records & structure",
+   "items": [
+    {
+     "id": "E-1",
+     "title": "Business details",
+     "detail": "EIN or SSN, business name, accounting method"
+    },
+    {
+     "id": "E-2",
+     "title": "Quarterly bookkeeping",
+     "detail": "profit and loss, bank statements, reconciled accounts"
+    },
+    {
+     "id": "E-3",
+     "title": "Travel and meals",
+     "detail": "receipts, business purpose; meals 50%"
+    },
+    {
+     "id": "E-4",
+     "title": "S corporation or LLC evaluation",
+     "detail": "does an S election still fit?"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "1099-NEC threshold",
+   "detail": "$2,000 for 2026 payments — fewer forms, same reporting: every dollar of self-employment income is still taxable."
+  },
+  {
+   "label": "Mileage mid-year change",
+   "detail": "72.5¢ per business mile January 1–June 30, 2026 and 76¢ July 1–December 31, 2026."
+  },
+  {
+   "label": "Retirement and HSA",
+   "detail": "401(k) elective deferral $24,500 (+$8,000 at 50+); HSA $4,400 self / $8,750 family for 2026."
+  }
+ ],
+ "meta_title": "2026 Freelancer & 1099 Contractor Tax Checklist (Schedule C)",
+ "meta_desc": "2026 freelancer and 1099 contractor tax checklist: 1099 income, expenses, mileage, home office, SE tax at 15.3%, QBI, retirement and estimated tax.",
+ "keywords": "1099 contractor tax checklist 2026 · freelancer tax deduction checklist",
+ "preset": "none (new)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-freelancer-1099-contractor-tax-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-freelancer-1099-contractor-tax-checklist.pdf",
+ "item_count": 24,
+ "section_count": 5,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

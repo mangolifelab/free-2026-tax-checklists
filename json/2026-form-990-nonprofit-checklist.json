@@ -1,0 +1,237 @@
+{
+ "checklist_no": 7,
+ "slug": "2026-form-990-nonprofit-checklist",
+ "title": "2026 Form 990 — Nonprofit Tax Return Checklist",
+ "h1": [
+  "2026 Form 990",
+  "Nonprofit Tax Return Checklist"
+ ],
+ "lede": "Governance, financial and schedule documents a tax-exempt organization collects for its 2026 Form 990, 990-EZ or 990-N.",
+ "tax_year": 2026,
+ "filing_season": 2027,
+ "return_due": {
+  "label": "RETURN DUE",
+  "date": "May 17, 2027",
+  "note": "Calendar-year filer (May 15 is a Saturday)"
+ },
+ "key_date_2": {
+  "label": "EXTENSION",
+  "date": "Nov 15, 2027",
+  "note": "Form 8868 — automatic 6 months"
+ },
+ "facts": [
+  {
+   "label": "Form 990",
+   "amount": "≥ $200,000",
+   "note": "gross receipts, or total assets ≥ $500,000 at year-end"
+  },
+  {
+   "label": "Form 990-EZ",
+   "amount": "< $200,000",
+   "note": "gross receipts and total assets under $500,000"
+  },
+  {
+   "label": "Form 990-N",
+   "amount": "≤ $50,000",
+   "note": "gross receipts normally $50,000 or less — e-Postcard"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "name": "Governance & documents",
+   "items": [
+    {
+     "id": "A-1",
+     "title": "Form 1023 / 1024 and IRS determination letter",
+     "detail": "501(c)(3) status"
+    },
+    {
+     "id": "A-2",
+     "title": "Bylaws and amendments",
+     "detail": "current signed copy"
+    },
+    {
+     "id": "A-3",
+     "title": "Board and committee minutes",
+     "detail": "for the fiscal year"
+    },
+    {
+     "id": "A-4",
+     "title": "Conflict of interest and whistleblower policies",
+     "detail": "signed and current"
+    },
+    {
+     "id": "A-5",
+     "title": "Document retention and compensation policies",
+     "detail": "if adopted"
+    },
+    {
+     "id": "A-6",
+     "title": "State registration and charitable solicitation renewals",
+     "detail": "every state"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Financial statements",
+   "items": [
+    {
+     "id": "B-1",
+     "title": "Audited or reviewed statements — or trial balance and general ledger",
+     "detail": "fiscal year-end"
+    },
+    {
+     "id": "B-2",
+     "title": "Bank statements and reconciliations",
+     "detail": "all accounts, all months"
+    },
+    {
+     "id": "B-3",
+     "title": "Investment and brokerage statements",
+     "detail": "year-end values and unrealized gains"
+    },
+    {
+     "id": "B-4",
+     "title": "Fixed asset register and depreciation schedule",
+     "detail": "as of fiscal year-end"
+    },
+    {
+     "id": "B-5",
+     "title": "Accounts receivable and payable aging",
+     "detail": "as of fiscal year-end"
+    },
+    {
+     "id": "B-6",
+     "title": "Net asset detail",
+     "detail": "with and without donor restrictions, board designations"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Revenue records",
+   "items": [
+    {
+     "id": "C-1",
+     "title": "Contribution detail and pledge schedules",
+     "detail": "donor, date, amount, restriction"
+    },
+    {
+     "id": "C-2",
+     "title": "Grant agreements and award letters",
+     "detail": "every active grant"
+    },
+    {
+     "id": "C-3",
+     "title": "Fundraising events",
+     "detail": "ticket sales, auction proceeds, costs, sponsorships"
+    },
+    {
+     "id": "C-4",
+     "title": "Program service revenue",
+     "detail": "fees, tuition, admissions, memberships"
+    },
+    {
+     "id": "C-5",
+     "title": "Government grants and contracts",
+     "detail": "award letters and performance reports"
+    },
+    {
+     "id": "C-6",
+     "title": "Noncash contributions",
+     "detail": "in-kind values: goods, services, vehicles"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Expense records",
+   "items": [
+    {
+     "id": "D-1",
+     "title": "Payroll summary, W-2s and 1099s",
+     "detail": "employees and contractors"
+    },
+    {
+     "id": "D-2",
+     "title": "Program vs. management expense allocation",
+     "detail": "payroll, occupancy, shared costs"
+    },
+    {
+     "id": "D-3",
+     "title": "Grants paid schedule",
+     "detail": "recipient, amount, purpose"
+    },
+    {
+     "id": "D-4",
+     "title": "Professional fees, occupancy, travel and insurance",
+     "detail": "ledger detail"
+    },
+    {
+     "id": "D-5",
+     "title": "Joint costs and lobbying expenses",
+     "detail": "if any"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Schedules & compliance",
+   "items": [
+    {
+     "id": "E-1",
+     "title": "Schedule A — public charity status",
+     "detail": "public support test data"
+    },
+    {
+     "id": "E-2",
+     "title": "Schedule B — contributors; Schedule L — interested persons",
+     "detail": "as applicable"
+    },
+    {
+     "id": "E-3",
+     "title": "Schedules C, F, G, I, J, K and M",
+     "detail": "as they apply to your activities"
+    },
+    {
+     "id": "E-4",
+     "title": "Schedule O — supplemental explanations",
+     "detail": "policies, mission, governance answers"
+    },
+    {
+     "id": "E-5",
+     "title": "Prior-year Form 990, 990-T and IRS notices",
+     "detail": "as filed, every page"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "label": "Which form",
+   "detail": "990 if gross receipts are $200,000 or more or total assets are $500,000 or more; 990-EZ below both; 990-N if receipts are normally $50,000 or less."
+  },
+  {
+   "label": "Due date",
+   "detail": "May 17, 2027 — the 15th day of the fifth month falls on a Saturday; Form 8868 extends to November 15, 2027."
+  },
+  {
+   "label": "UBIT",
+   "detail": "unrelated business income of $1,000 or more from a trade or business usually also requires Form 990-T — keep that activity's books separately."
+  }
+ ],
+ "meta_title": "2026 Form 990 Checklist for Nonprofits (Tax Year 2026)",
+ "meta_desc": "A 2026 Form 990 checklist: governance, financials, revenue and expense records, Schedules A–O, 990-EZ/990-N thresholds and the May 17, 2027 due date.",
+ "keywords": "2026 form 990 checklist · nonprofit tax return checklist 2026",
+ "preset": "nonprofit-audit (9-item audit preset — related, not the same list)",
+ "source_url": "https://pbc.mangolifelab.com/checklists/2026-form-990-nonprofit-checklist",
+ "pdf_url": "https://pbc.mangolifelab.com/checklists/2026-form-990-nonprofit-checklist.pdf",
+ "item_count": 28,
+ "section_count": 5,
+ "license": "CC BY 4.0",
+ "attribution": "Mango Life Lab — PBC Portal (https://pbc.mangolifelab.com/checklists)",
+ "checked": "2026-12-30",
+ "generated_at": "2026-12-30T13:05:48Z"
+}

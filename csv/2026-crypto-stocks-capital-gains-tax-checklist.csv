@@ -1,0 +1,25 @@
+checklist_no,slug,checklist,section_id,section,item_id,item,detail
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,A,Brokerage & exchange statements,A-1,Form 1099-B,"equities, options, funds from every broker"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,A,Brokerage & exchange statements,A-2,Form 1099-DA,digital asset proceeds and basis from every broker
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,A,Brokerage & exchange statements,A-3,Form 1099-INT and 1099-DIV,interest and dividends
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,A,Brokerage & exchange statements,A-4,Year-end statements,"every brokerage, exchange, custodian"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,A,Brokerage & exchange statements,A-5,Cost basis and lot selection records,historical lots and transfers
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,B,Digital asset transactions,B-1,Sales and trades of crypto,"date, amount, proceeds, cost"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,B,Digital asset transactions,B-2,Wallet-to-wallet transfers,"for basis tracking, not a sale"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,B,Digital asset transactions,B-3,"Staking, mining, airdrops and hard forks",rewards counted as income
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,B,Digital asset transactions,B-4,"NFTs, DeFi and liquidity","income, fees, disposals"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,B,Digital asset transactions,B-5,Stablecoin and payment transactions,spending crypto is a disposition
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,B,Digital asset transactions,B-6,Foreign exchange accounts,FBAR and Form 8938 checks
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,C,Stocks & funds,C-1,Sales and exchanges,"date acquired, date sold, proceeds, cost"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,C,Stocks & funds,C-2,Wash sale adjustments,"notices from brokers, 30-day rule"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,C,Stocks & funds,C-3,Dividends: ordinary and qualified,1099-DIV
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,C,Stocks & funds,C-4,"RSU, ESPP, stock options and ISOs","1099-B, Form 3921, 3922"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,D,"Losses, basis & carryovers",D-1,Capital loss carryforward,prior-year Schedule D worksheet
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,D,"Losses, basis & carryovers",D-2,"$3,000 loss limit",excess carries to next year
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,D,"Losses, basis & carryovers",D-3,Return of capital and K-1 distributions,"1099-DIV box 3, K-1"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,D,"Losses, basis & carryovers",D-4,Inherited or gifted assets,"step-up basis, gift basis records"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,E,Reporting & other items,E-1,Form 8949 detail,"description, date acquired, date sold, proceeds, basis"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,E,Reporting & other items,E-2,Schedule D,short-term and long-term summary
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,E,Reporting & other items,E-3,Prior-year return and Form 8949,as filed
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,E,Reporting & other items,E-4,Investment expenses and interest,"margin interest, advisory fees"
+19,2026-crypto-stocks-capital-gains-tax-checklist,2026 Crypto & Stocks — Capital Gains Tax Checklist,E,Reporting & other items,E-5,State return and residency,state capital gain treatment
