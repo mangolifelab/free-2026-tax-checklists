@@ -6,6 +6,25 @@ Twenty document request checklists for tax year 2026 — **474 items** across 20
 - **Free client portal — no login, no client passwords**: <https://pbc.mangolifelab.com/free-client-portal>
 - **Start free — 3 active clients, no credit card**: <https://pbc.mangolifelab.com/start>
 
+## What changed from 2025 to 2026
+
+| What changed | 2025 | 2026 | Checklist in this pack |
+|---|---|---|---|
+| Form 1099-NEC / 1099-MISC reporting threshold | $600 | **$2,000** — payments made in 2026 (most 1099-MISC boxes; indexed after 2026) | [1099-NEC](checklists/2026-form-1099-nec-year-end-vendor-w9-checklist.md) · [Schedule C](checklists/2026-schedule-c-sole-proprietor-checklist.md) |
+| Social Security wage base | $176,100 | **$184,500** | [Form 941 payroll](checklists/2026-quarterly-payroll-941-tax-checklist.md) · [Schedule C](checklists/2026-schedule-c-sole-proprietor-checklist.md) |
+| Standard deduction — single / joint / head of household | $15,750 / $31,500 / $23,625 | **$16,100 / $32,200 / $24,150** | [Form 1040](checklists/2026-form-1040-individual-tax-checklist.md) |
+| SALT deduction cap | $40,000 | **$40,400** — phases down 30% above $505,000 MAGI; floor $10,000 | [Form 1040](checklists/2026-form-1040-individual-tax-checklist.md) |
+| Business mileage rate | 70¢ per mile | **72.5¢ Jan 1–Jun 30 · 76¢ Jul 1–Dec 31** | [Schedule C](checklists/2026-schedule-c-sole-proprietor-checklist.md) · [Schedule E](checklists/2026-schedule-e-rental-property-checklist.md) · [Monthly bookkeeping](checklists/2026-monthly-bookkeeping-close-checklist.md) · [Year-end cleanup](checklists/2026-year-end-bookkeeping-cleanup-catch-up-checklist.md) · [Real estate agent](checklists/2026-real-estate-agent-tax-deduction-checklist.md) |
+| 401(k) deferral / HSA limits | $23,500 (+$7,500 catch-up) · HSA $4,300 self / $8,550 family | **$24,500 (+$8,000 catch-up) · HSA $4,400 self / $8,750 family** | [Freelancer 1099](checklists/2026-freelancer-1099-contractor-tax-checklist.md) |
+| QBI deduction threshold — single / joint | $197,300 / $394,600 | **$201,750 / $403,500** — plus a new **$400 minimum** once QBI is $1,000 or more | [Form 1040](checklists/2026-form-1040-individual-tax-checklist.md) · [1120-S](checklists/2026-form-1120-s-s-corp-checklist.md) · [1065](checklists/2026-form-1065-partnership-checklist.md) · [Schedule C](checklists/2026-schedule-c-sole-proprietor-checklist.md) · [Real estate agent](checklists/2026-real-estate-agent-tax-deduction-checklist.md) |
+| Form 1099-DA cost basis | gross proceeds only | **proceeds + cost basis** for covered digital assets acquired after 2025 and held in the same account | [Crypto & stocks](checklists/2026-crypto-stocks-capital-gains-tax-checklist.md) |
+| Charitable contributions | no 0.5% floor; no non-itemizer deduction | **New for 2026:** itemizers deduct only gifts above 0.5% of AGI; non-itemizers up to **$1,000 ($2,000 joint)** of cash gifts | [Form 1040](checklists/2026-form-1040-individual-tax-checklist.md) · [Schedule E](checklists/2026-schedule-e-rental-property-checklist.md) |
+| Estate and gift tax basic exclusion | $13,990,000 | **$15,000,000** | [Form 1041 trust & estate](checklists/2026-form-1041-trust-estate-checklist.md) |
+
+*Source figures verified as of 2026-12-30; confirm against current IRS instructions before filing.*
+
+Sources checked: IRS Rev. Proc. 2025-32 (2026 figures) and Rev. Proc. 2024-40 (2025 figures), IRS news release IR-2025-103 (2025 standard deduction after OBBBA), the SSA 2026 COLA fact sheet, IRS standard mileage rates, IRS 2026 retirement plan limits, and the December 2026 Instructions for Forms 1099-MISC and 1099-NEC.
+
 ## What's inside
 
 | Path | What it is |

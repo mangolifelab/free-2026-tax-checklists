@@ -53,7 +53,7 @@ def main() -> int:
     for needle in ("CC BY 4.0", "https://pbc.mangolifelab.com/checklists",
                    "https://pbc.mangolifelab.com/free-client-portal",
                    "No AI touches client files", "24-hour free done-for-you checklist setup",
-                   "Roll forward prior-year item numbers"):
+                   "Roll forward prior-year item numbers", "What changed from 2025 to 2026"):
         if needle not in readme:
             errs.append(f"README missing {needle!r}")
     if errs:

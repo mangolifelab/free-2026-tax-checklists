@@ -24,7 +24,7 @@
   "ESIGN representation letter + hash-chained audit log PDF on every plan, Free included"
  ],
  "checked": "2026-12-30",
- "generated_at": "2026-12-30T13:05:48Z",
+ "generated_at": "2026-12-30T13:19:04Z",
  "files": [
   {
    "path": "LICENSE",
@@ -33,8 +33,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 14465,
-   "sha256": "bd0de26262e28ee71650813a6cc348f3f1fd39ff48e07e56c9fbd64d58c9fc34"
+   "bytes": 17834,
+   "sha256": "a46fb47833fa59d19a1f63c62531ed391adb470ec93c7eece985b4c3e10c883a"
   },
   {
    "path": "checklists/2026-crypto-stocks-capital-gains-tax-checklist.md",
@@ -348,8 +348,8 @@
   },
   {
    "path": "scripts/verify_pack.py",
-   "bytes": 2532,
-   "sha256": "c7d7bd6d81d7379cb94b99943122d19cf9f4a5da52e970d1ce344e0f57b53a9a"
+   "bytes": 2566,
+   "sha256": "48520aad9031299f199870cec543ede4c2ecc644992d3dab11f57e1df66d6436"
   },
   {
    "path": "tracker/2026-tax-checklist-tracker.csv",
